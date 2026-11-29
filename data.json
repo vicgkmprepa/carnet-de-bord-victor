@@ -132,70 +132,70 @@
         {
           "nom": "Maths I",
           "note_objectif": 16.5,
-          "note_obtenue": null,
+          "note_obtenue": 16.5,
           "commentaire": "",
           "causes_erreur": []
         },
         {
           "nom": "Maths II",
           "note_objectif": 13,
-          "note_obtenue": null,
+          "note_obtenue": 13,
           "commentaire": "",
           "causes_erreur": []
         },
         {
           "nom": "HGG",
           "note_objectif": 15,
-          "note_obtenue": null,
+          "note_obtenue": 15,
           "commentaire": "",
           "causes_erreur": []
         },
         {
           "nom": "Anglais",
           "note_objectif": 12,
-          "note_obtenue": null,
+          "note_obtenue": 12,
           "commentaire": "",
           "causes_erreur": []
         },
         {
           "nom": "Espagnol",
           "note_objectif": 12.5,
-          "note_obtenue": null,
+          "note_obtenue": 12.5,
           "commentaire": "",
           "causes_erreur": []
         },
         {
           "nom": "CG",
           "note_objectif": 15,
-          "note_obtenue": null,
+          "note_obtenue": 15,
           "commentaire": "",
           "causes_erreur": []
         },
         {
           "nom": "Synthèse",
           "note_objectif": 14,
-          "note_obtenue": null,
+          "note_obtenue": 14,
           "commentaire": "",
           "causes_erreur": []
         },
         {
           "nom": "Maths I (bis)",
           "note_objectif": 16,
-          "note_obtenue": null,
+          "note_obtenue": 16,
           "commentaire": "",
           "causes_erreur": []
         },
         {
           "nom": "HGG (bis)",
           "note_objectif": 15,
-          "note_obtenue": null,
+          "note_obtenue": 15,
           "commentaire": "",
           "causes_erreur": []
         },
         {
           "nom": "CG (bis)",
           "note_objectif": 15,
-          "note_obtenue": null,
+          "note_obtenue": 15,
           "commentaire": "",
           "causes_erreur": []
         }
