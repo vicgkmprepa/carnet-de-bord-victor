@@ -14689,18 +14689,6 @@
       "contenu": ""
     },
     {
-      "statut": "planifie",
-      "theme": "",
-      "estCours": false,
-      "devoirIds": [],
-      "id": "sp-bc965f1c-7edb-4d49-8fcc-00b64ea97b03",
-      "date": "2026-12-12",
-      "debut": "07:00",
-      "fin": "23:59",
-      "matiere": "Général",
-      "titre": "RÉORGANISER"
-    },
-    {
       "id": "sp-031fe4bb-e420-45b9-9b4b-80971d7c7435",
       "date": "2026-12-06",
       "debut": "14:00",
