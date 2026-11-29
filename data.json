@@ -14760,6 +14760,17 @@
       "fin": "23:59",
       "matiere": "Général",
       "titre": "RÉORGANISER"
+    },
+    {
+      "id": "sp-031fe4bb-e420-45b9-9b4b-80971d7c7435",
+      "date": "2026-12-06",
+      "debut": "14:00",
+      "fin": "15:00",
+      "matiere": "CG",
+      "titre": "",
+      "theme": "",
+      "statut": "planifie",
+      "estCours": false
     }
   ],
   "geopolitique_revisions": [
