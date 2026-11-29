@@ -14738,18 +14738,6 @@
       "titre": "RÉORGANISER"
     },
     {
-      "statut": "planifie",
-      "theme": "",
-      "estCours": false,
-      "devoirIds": [],
-      "id": "sp-0bc71343-37df-448f-a853-32f2d4093fc4",
-      "date": "2026-12-13",
-      "debut": "07:00",
-      "fin": "23:59",
-      "matiere": "Général",
-      "titre": "RÉORGANISER"
-    },
-    {
       "id": "sp-031fe4bb-e420-45b9-9b4b-80971d7c7435",
       "date": "2026-12-06",
       "debut": "14:00",
