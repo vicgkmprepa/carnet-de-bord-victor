@@ -16103,6 +16103,16 @@
           "tempsMinutes": null,
           "aRevoir": false,
           "commentaire": ""
+        },
+        {
+          "id": "ex-f103cef3-7e34-4890-b0d3-7a42fae7c5cc",
+          "nom": "Exercice 2",
+          "date": "2026-11-29",
+          "difficulte": "Moyen",
+          "theme": "Algèbre",
+          "tempsMinutes": null,
+          "aRevoir": false,
+          "commentaire": ""
         }
       ],
       "avancement": "partiel",
