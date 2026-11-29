@@ -14735,6 +14735,17 @@
       "matiere": "Maths",
       "titre": "Correction du DST du dimanche",
       "contenu": ""
+    },
+    {
+      "id": "sp-bc965f1c-7edb-4d49-8fcc-00b64ea97b03",
+      "date": "2026-12-12",
+      "debut": "07:00",
+      "fin": "23:00",
+      "matiere": "Maths",
+      "titre": "RÉORGANISER",
+      "theme": "",
+      "statut": "planifie",
+      "estCours": false
     }
   ],
   "geopolitique_revisions": [
