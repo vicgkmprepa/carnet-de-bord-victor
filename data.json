@@ -14721,6 +14721,17 @@
       "theme": "",
       "statut": "planifie",
       "estCours": false
+    },
+    {
+      "id": "sp-a4769510-228d-4465-a5c1-f2582278de96",
+      "date": "2026-12-13",
+      "debut": "11:00",
+      "fin": "13:00",
+      "matiere": "Espagnol",
+      "titre": "",
+      "theme": "",
+      "statut": "planifie",
+      "estCours": false
     }
   ],
   "geopolitique_revisions": [
