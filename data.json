@@ -14584,18 +14584,6 @@
       "titre": "HGG/CG"
     },
     {
-      "statut": "planifie",
-      "theme": "",
-      "estCours": false,
-      "devoirIds": [],
-      "id": "sp-efced205-7b11-4e48-8ba3-8399db1df370",
-      "date": "2026-12-13",
-      "debut": "21:30",
-      "fin": "23:00",
-      "matiere": "Anglais",
-      "titre": ""
-    },
-    {
       "statut": "realise",
       "theme": "",
       "estCours": false,
