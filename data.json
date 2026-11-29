@@ -16093,6 +16093,16 @@
           "tempsMinutes": 80,
           "aRevoir": false,
           "commentaire": ""
+        },
+        {
+          "id": "ex-e770703a-469a-4f14-9f87-fc8845da495f",
+          "nom": "Exercice 1",
+          "date": "2026-11-29",
+          "difficulte": "Moyen",
+          "theme": "Analyse",
+          "tempsMinutes": null,
+          "aRevoir": false,
+          "commentaire": ""
         }
       ],
       "avancement": "partiel",
