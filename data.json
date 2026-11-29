@@ -16101,7 +16101,15 @@
       "id": "am-b2b61505-320b-4ef4-b8bb-5e592242476d",
       "nom": "EML 2026 ECE",
       "categorie": "EM",
-      "tentativesBlanches": []
+      "tentativesBlanches": [
+        {
+          "id": "tb-d632fc33-c6c6-4862-916c-1ceb325b8897",
+          "date": "2026-11-29",
+          "commentaire": "",
+          "note": null,
+          "tempsMinutes": null
+        }
+      ]
     },
     {
       "exercices": [
