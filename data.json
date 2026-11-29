@@ -14441,18 +14441,6 @@
       "theme": "",
       "estCours": false,
       "devoirIds": [],
-      "id": "sp-cb86265a-b8b4-42f5-8f01-e0c60ed790bd",
-      "date": "2026-12-11",
-      "debut": "07:00",
-      "fin": "08:05",
-      "matiere": "HGG",
-      "titre": ""
-    },
-    {
-      "statut": "planifie",
-      "theme": "",
-      "estCours": false,
-      "devoirIds": [],
       "id": "sp-85d227c4-cd28-4044-8a32-167049c9c924",
       "date": "2026-12-11",
       "debut": "12:15",
