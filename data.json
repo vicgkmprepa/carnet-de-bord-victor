@@ -16113,6 +16113,16 @@
           "tempsMinutes": null,
           "aRevoir": false,
           "commentaire": ""
+        },
+        {
+          "id": "ex-7ae4b9cc-60fc-4f3d-b342-a05f03718514",
+          "nom": "Exercice 3",
+          "date": "2026-11-29",
+          "difficulte": "Moyen",
+          "theme": "Probabilités",
+          "tempsMinutes": null,
+          "aRevoir": false,
+          "commentaire": ""
         }
       ],
       "avancement": "partiel",
