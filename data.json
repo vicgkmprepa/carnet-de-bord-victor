@@ -14512,18 +14512,6 @@
     },
     {
       "statut": "planifie",
-      "theme": "Probabilités",
-      "estCours": false,
-      "devoirIds": [],
-      "id": "sp-abc0f439-a4d8-4c12-aab7-b21c18d78030",
-      "date": "2026-12-12",
-      "debut": "13:00",
-      "fin": "15:00",
-      "matiere": "Maths",
-      "titre": "Devoirs pour Joulak"
-    },
-    {
-      "statut": "planifie",
       "theme": "",
       "estCours": false,
       "devoirIds": [],
