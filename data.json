@@ -14743,6 +14743,17 @@
       "theme": "",
       "statut": "planifie",
       "estCours": false
+    },
+    {
+      "id": "sp-92f774ef-8b75-479e-8ffa-e8aad3e6f40a",
+      "date": "2026-12-13",
+      "debut": "20:30",
+      "fin": "22:30",
+      "matiere": "HGG",
+      "titre": "",
+      "theme": "",
+      "statut": "planifie",
+      "estCours": false
     }
   ],
   "geopolitique_revisions": [
