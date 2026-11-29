@@ -13745,7 +13745,7 @@
       "contenu": "10x10 (20h-20h25) - Révision des oeuvres les moins connues (20h25-21h10) - 8x8 (21h10-21h30)"
     },
     {
-      "statut": "planifie",
+      "statut": "realise",
       "theme": "",
       "estCours": false,
       "devoirIds": [],
@@ -14738,26 +14738,28 @@
       "contenu": ""
     },
     {
+      "statut": "planifie",
+      "theme": "",
+      "estCours": false,
+      "devoirIds": [],
       "id": "sp-bc965f1c-7edb-4d49-8fcc-00b64ea97b03",
       "date": "2026-12-12",
       "debut": "07:00",
       "fin": "23:59",
       "matiere": "Général",
-      "titre": "RÉORGANISER",
-      "theme": "",
-      "statut": "planifie",
-      "estCours": false
+      "titre": "RÉORGANISER"
     },
     {
+      "statut": "planifie",
+      "theme": "",
+      "estCours": false,
+      "devoirIds": [],
       "id": "sp-0bc71343-37df-448f-a853-32f2d4093fc4",
       "date": "2026-12-13",
       "debut": "07:00",
       "fin": "23:59",
       "matiere": "Général",
-      "titre": "RÉORGANISER",
-      "theme": "",
-      "statut": "planifie",
-      "estCours": false
+      "titre": "RÉORGANISER"
     }
   ],
   "geopolitique_revisions": [
@@ -16156,11 +16158,11 @@
       "categorie": "EM",
       "tentativesBlanches": [
         {
+          "note": null,
+          "tempsMinutes": null,
           "id": "tb-d632fc33-c6c6-4862-916c-1ceb325b8897",
           "date": "2026-11-29",
-          "commentaire": "",
-          "note": null,
-          "tempsMinutes": null
+          "commentaire": ""
         }
       ]
     },
