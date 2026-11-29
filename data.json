@@ -131,42 +131,42 @@
       "matieres": [
         {
           "nom": "Maths I",
-          "note_objectif": null,
+          "note_objectif": 16.5,
           "note_obtenue": null,
           "commentaire": "",
           "causes_erreur": []
         },
         {
           "nom": "Maths II",
-          "note_objectif": null,
+          "note_objectif": 13,
           "note_obtenue": null,
           "commentaire": "",
           "causes_erreur": []
         },
         {
           "nom": "HGG",
-          "note_objectif": null,
+          "note_objectif": 15,
           "note_obtenue": null,
           "commentaire": "",
           "causes_erreur": []
         },
         {
           "nom": "Anglais",
-          "note_objectif": null,
+          "note_objectif": 12,
           "note_obtenue": null,
           "commentaire": "",
           "causes_erreur": []
         },
         {
           "nom": "Espagnol",
-          "note_objectif": null,
+          "note_objectif": 12.5,
           "note_obtenue": null,
           "commentaire": "",
           "causes_erreur": []
         },
         {
           "nom": "CG",
-          "note_objectif": null,
+          "note_objectif": 15,
           "note_obtenue": null,
           "commentaire": "",
           "causes_erreur": []
@@ -180,21 +180,21 @@
         },
         {
           "nom": "Maths I (bis)",
-          "note_objectif": null,
+          "note_objectif": 16,
           "note_obtenue": null,
           "commentaire": "",
           "causes_erreur": []
         },
         {
           "nom": "HGG (bis)",
-          "note_objectif": null,
+          "note_objectif": 15,
           "note_obtenue": null,
           "commentaire": "",
           "causes_erreur": []
         },
         {
           "nom": "CG (bis)",
-          "note_objectif": null,
+          "note_objectif": 15,
           "note_obtenue": null,
           "commentaire": "",
           "causes_erreur": []
