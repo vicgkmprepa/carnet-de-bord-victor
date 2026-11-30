@@ -13746,7 +13746,7 @@
       "contenu": "Apprentissage Q2 Should governments ban teenagers from social media? (0h30) + Vidéo TLDR (0h10) + Anki (0h10) + Apprentissage Fiche TLDR (0h10)"
     },
     {
-      "statut": "planifie",
+      "statut": "realise",
       "theme": "",
       "estCours": false,
       "devoirIds": [],
@@ -13755,7 +13755,8 @@
       "debut": "07:00",
       "fin": "08:05",
       "matiere": "HGG",
-      "titre": ""
+      "titre": "",
+      "contenu": "Apprentissage MO (0h40) + 10x10"
     },
     {
       "statut": "planifie",
