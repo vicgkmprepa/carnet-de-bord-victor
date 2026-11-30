@@ -13784,7 +13784,7 @@
       "titre": ""
     },
     {
-      "statut": "planifie",
+      "statut": "realise",
       "theme": "",
       "estCours": false,
       "devoirIds": [],
@@ -13794,7 +13794,7 @@
       "fin": "19:00",
       "matiere": "CG",
       "titre": "",
-      "contenu": "Plan détaillé + intro"
+      "contenu": "Bloc 1 : 15 œuvres × 5 min (1h15)"
     },
     {
       "statut": "planifie",
