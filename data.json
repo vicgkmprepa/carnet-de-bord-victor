@@ -13925,7 +13925,7 @@
     },
     {
       "statut": "planifie",
-      "theme": "Python",
+      "theme": "Probabilités",
       "estCours": false,
       "devoirIds": [],
       "id": "sp-e7ee31d7-4a09-482e-984f-f120654a2923",
@@ -13933,7 +13933,7 @@
       "debut": "18:00",
       "fin": "19:00",
       "matiere": "Maths",
-      "titre": ""
+      "titre": "Exercice 13 Joulak"
     },
     {
       "statut": "planifie",
