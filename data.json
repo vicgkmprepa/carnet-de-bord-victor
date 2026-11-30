@@ -14707,6 +14707,17 @@
       "statut": "realise",
       "estCours": false,
       "contenu": "Thème (0h30) + Anki (0h10) + Correction (0h20) + Apprentissage Q2 social media (0h20) + TLDR Apprentissage (0h10)"
+    },
+    {
+      "id": "sp-36812073-d382-49bc-96e5-c2522952a843",
+      "date": "2026-12-04",
+      "debut": "15:00",
+      "fin": "16:00",
+      "matiere": "Maths",
+      "titre": "",
+      "theme": "",
+      "statut": "planifie",
+      "estCours": false
     }
   ],
   "geopolitique_revisions": [
