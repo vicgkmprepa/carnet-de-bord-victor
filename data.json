@@ -6173,18 +6173,6 @@
       "theme": "",
       "estCours": true,
       "devoirIds": [],
-      "id": "sp-6f43efe5-9a3f-4244-893b-92bf3dea067a",
-      "date": "2026-12-04",
-      "debut": "14:10",
-      "fin": "15:05",
-      "matiere": "Espagnol",
-      "titre": ""
-    },
-    {
-      "statut": "planifie",
-      "theme": "",
-      "estCours": true,
-      "devoirIds": [],
       "id": "sp-c01790aa-6abe-4ca4-8c67-05c0847efa16",
       "date": "2026-12-04",
       "debut": "15:05",
