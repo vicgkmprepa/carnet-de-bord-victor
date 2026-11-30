@@ -6173,18 +6173,6 @@
       "theme": "",
       "estCours": true,
       "devoirIds": [],
-      "id": "sp-00f208fc-32fc-4e17-90db-9b3e4d2c2dee",
-      "date": "2026-12-04",
-      "debut": "08:15",
-      "fin": "10:05",
-      "matiere": "Maths",
-      "titre": "Maths - Joulak"
-    },
-    {
-      "statut": "planifie",
-      "theme": "",
-      "estCours": true,
-      "devoirIds": [],
       "id": "sp-0a244cb5-02e3-4546-8c43-c7669ed6987e",
       "date": "2026-12-04",
       "debut": "10:20",
