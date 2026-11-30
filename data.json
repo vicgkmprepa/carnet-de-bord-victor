@@ -6053,18 +6053,6 @@
       "theme": "",
       "estCours": true,
       "devoirIds": [],
-      "id": "sp-f4ddc13f-7b75-4b67-9461-e2c787ff1042",
-      "date": "2026-12-01",
-      "debut": "12:10",
-      "fin": "13:05",
-      "matiere": "Maths",
-      "titre": "Maths - Preteseille"
-    },
-    {
-      "statut": "planifie",
-      "theme": "",
-      "estCours": true,
-      "devoirIds": [],
       "id": "sp-22d0f336-b981-4b5d-9a6a-3ef04ae64c83",
       "date": "2026-12-01",
       "debut": "14:10",
