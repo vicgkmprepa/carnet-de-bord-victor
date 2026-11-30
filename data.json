@@ -13860,7 +13860,7 @@
       "titre": ""
     },
     {
-      "statut": "planifie",
+      "statut": "realise",
       "theme": "",
       "estCours": false,
       "devoirIds": [],
@@ -13870,7 +13870,7 @@
       "fin": "21:30",
       "matiere": "Maths",
       "titre": "Devoirs de Maths",
-      "contenu": "15 minutes de cours d'Analyse"
+      "contenu": ""
     },
     {
       "statut": "planifie",
