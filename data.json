@@ -13962,14 +13962,14 @@
     },
     {
       "statut": "planifie",
-      "theme": "",
+      "theme": "Annale",
       "estCours": false,
       "devoirIds": [],
       "id": "sp-6d192bcd-b261-4267-b151-0cf909e76645",
       "date": "2026-12-04",
       "debut": "08:00",
       "fin": "12:00",
-      "matiere": "HGG",
+      "matiere": "Maths",
       "titre": ""
     },
     {
