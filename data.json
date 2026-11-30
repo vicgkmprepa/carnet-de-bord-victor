@@ -6173,18 +6173,6 @@
       "theme": "",
       "estCours": true,
       "devoirIds": [],
-      "id": "sp-c01790aa-6abe-4ca4-8c67-05c0847efa16",
-      "date": "2026-12-04",
-      "debut": "15:05",
-      "fin": "16:55",
-      "matiere": "Anglais",
-      "titre": ""
-    },
-    {
-      "statut": "planifie",
-      "theme": "",
-      "estCours": true,
-      "devoirIds": [],
       "id": "sp-d7beed78-a716-4779-8c1c-c077562c4b90",
       "date": "2026-12-07",
       "debut": "10:20",
