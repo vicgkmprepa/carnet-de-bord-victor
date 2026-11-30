@@ -13772,7 +13772,7 @@
       "contenu": "Correction DST de samedi"
     },
     {
-      "statut": "planifie",
+      "statut": "realise",
       "theme": "",
       "estCours": false,
       "devoirIds": [],
@@ -13781,7 +13781,8 @@
       "debut": "17:15",
       "fin": "17:45",
       "matiere": "HGG",
-      "titre": ""
+      "titre": "",
+      "contenu": ""
     },
     {
       "statut": "realise",
