@@ -14717,7 +14717,8 @@
       "titre": "",
       "theme": "",
       "statut": "planifie",
-      "estCours": false
+      "estCours": false,
+      "contenu": "Correction"
     }
   ],
   "geopolitique_revisions": [
