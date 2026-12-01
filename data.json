@@ -14720,26 +14720,29 @@
       "titre": ""
     },
     {
+      "statut": "realise",
+      "theme": "",
+      "estCours": false,
+      "devoirIds": [],
       "id": "sp-fef29122-7bea-4c48-beb1-dc9c008a857c",
       "date": "2026-12-01",
       "debut": "11:40",
       "fin": "13:00",
       "matiere": "HGG",
       "titre": "",
-      "theme": "",
-      "statut": "planifie",
-      "estCours": false
+      "contenu": ""
     },
     {
+      "statut": "planifie",
+      "theme": "",
+      "estCours": false,
+      "devoirIds": [],
       "id": "sp-a1a20883-aefe-46c2-ab0a-210334bb279e",
       "date": "2026-12-02",
       "debut": "14:50",
       "fin": "15:40",
       "matiere": "HGG",
-      "titre": "Fichage",
-      "theme": "",
-      "statut": "planifie",
-      "estCours": false
+      "titre": "Fichage"
     }
   ],
   "geopolitique_revisions": [
