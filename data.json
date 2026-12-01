@@ -13776,7 +13776,7 @@
       "contenu": "Bloc 2 : 8 œuvres × 5 min (40 min) · Bloc 6 : 10 min · 8x8"
     },
     {
-      "statut": "planifie",
+      "statut": "realise",
       "theme": "",
       "estCours": false,
       "devoirIds": [],
@@ -13785,7 +13785,8 @@
       "debut": "08:30",
       "fin": "11:30",
       "matiere": "Espagnol",
-      "titre": ""
+      "titre": "",
+      "contenu": ""
     },
     {
       "statut": "planifie",
