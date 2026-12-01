@@ -13763,7 +13763,7 @@
       "titre": ""
     },
     {
-      "statut": "planifie",
+      "statut": "realise",
       "theme": "",
       "estCours": false,
       "devoirIds": [],
@@ -14609,116 +14609,126 @@
       "contenu": ""
     },
     {
+      "statut": "planifie",
+      "theme": "",
+      "estCours": false,
+      "devoirIds": [],
       "id": "sp-031fe4bb-e420-45b9-9b4b-80971d7c7435",
       "date": "2026-12-06",
       "debut": "14:00",
       "fin": "15:00",
       "matiere": "CG",
-      "titre": "",
-      "theme": "",
-      "statut": "planifie",
-      "estCours": false
+      "titre": ""
     },
     {
+      "statut": "planifie",
+      "theme": "",
+      "estCours": false,
+      "devoirIds": [],
       "id": "sp-875cc3a3-3dc7-4278-826e-fe210d3726c4",
       "date": "2026-12-13",
       "debut": "14:00",
       "fin": "16:00",
       "matiere": "CG",
-      "titre": "",
-      "theme": "",
-      "statut": "planifie",
-      "estCours": false
+      "titre": ""
     },
     {
+      "statut": "planifie",
+      "theme": "",
+      "estCours": false,
+      "devoirIds": [],
       "id": "sp-a4769510-228d-4465-a5c1-f2582278de96",
       "date": "2026-12-12",
       "debut": "13:15",
       "fin": "15:15",
       "matiere": "Anglais",
-      "titre": "",
-      "theme": "",
-      "statut": "planifie",
-      "estCours": false
+      "titre": ""
     },
     {
+      "statut": "planifie",
+      "theme": "",
+      "estCours": false,
+      "devoirIds": [],
       "id": "sp-35579e50-0b4e-4ae2-9575-7b8fd634f0cd",
       "date": "2026-12-13",
       "debut": "16:15",
       "fin": "19:30",
       "matiere": "Maths",
-      "titre": "",
-      "theme": "",
-      "statut": "planifie",
-      "estCours": false
+      "titre": ""
     },
     {
+      "statut": "planifie",
+      "theme": "",
+      "estCours": false,
+      "devoirIds": [],
       "id": "sp-92f774ef-8b75-479e-8ffa-e8aad3e6f40a",
       "date": "2026-12-13",
       "debut": "20:30",
       "fin": "22:30",
       "matiere": "HGG",
-      "titre": "",
-      "theme": "",
-      "statut": "planifie",
-      "estCours": false
+      "titre": ""
     },
     {
+      "statut": "planifie",
+      "theme": "",
+      "estCours": false,
+      "devoirIds": [],
       "id": "sp-7d90afb8-97dc-461b-a0d0-0b541163cc83",
       "date": "2026-12-12",
       "debut": "15:30",
       "fin": "16:30",
       "matiere": "CG",
-      "titre": "",
-      "theme": "",
-      "statut": "planifie",
-      "estCours": false
+      "titre": ""
     },
     {
+      "statut": "planifie",
+      "theme": "",
+      "estCours": false,
+      "devoirIds": [],
       "id": "sp-0cbd8d20-cfa2-4c16-8910-690698dcea33",
       "date": "2026-11-30",
       "debut": "08:15",
       "fin": "09:25",
       "matiere": "Général",
-      "titre": "",
-      "theme": "",
-      "statut": "planifie",
-      "estCours": false
+      "titre": ""
     },
     {
+      "statut": "realise",
+      "theme": "",
+      "estCours": false,
+      "devoirIds": [],
       "id": "sp-7f5c9a06-1661-41ab-a601-f92bab6defb0",
       "date": "2026-11-30",
       "debut": "21:30",
       "fin": "23:30",
       "matiere": "Anglais",
       "titre": "",
-      "theme": "",
-      "statut": "realise",
-      "estCours": false,
       "contenu": "Thème (0h30) + Anki (0h10) + Correction (0h20) + Apprentissage Q2 social media (0h20) + TLDR Apprentissage (0h10)"
     },
     {
+      "statut": "planifie",
+      "theme": "",
+      "estCours": false,
+      "devoirIds": [],
       "id": "sp-36812073-d382-49bc-96e5-c2522952a843",
       "date": "2026-12-04",
       "debut": "14:00",
       "fin": "15:00",
       "matiere": "Maths",
       "titre": "",
-      "theme": "",
-      "statut": "planifie",
-      "estCours": false,
       "contenu": "Correction"
     },
     {
+      "statut": "planifie",
+      "theme": "Probabilités",
+      "estCours": false,
+      "devoirIds": [],
       "id": "sp-b659665d-e0c8-4d54-af31-2826d7f55c74",
       "date": "2026-12-04",
       "debut": "15:00",
       "fin": "17:00",
       "matiere": "Maths",
-      "titre": "",
-      "theme": "Probabilités",
-      "statut": "planifie",
-      "estCours": false
+      "titre": ""
     }
   ],
   "geopolitique_revisions": [
