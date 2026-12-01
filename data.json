@@ -13938,18 +13938,6 @@
     },
     {
       "statut": "planifie",
-      "theme": "",
-      "estCours": false,
-      "devoirIds": [],
-      "id": "sp-e5fa5ad4-c376-4055-8d6f-c7031b06b4ba",
-      "date": "2026-12-03",
-      "debut": "21:30",
-      "fin": "23:30",
-      "matiere": "Anglais",
-      "titre": ""
-    },
-    {
-      "statut": "planifie",
       "theme": "Annale",
       "estCours": false,
       "devoirIds": [],
