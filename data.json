@@ -520,6 +520,14 @@
       "deadline": "2026-11-19",
       "statut": "fait",
       "faitLe": "2026-11-23"
+    },
+    {
+      "id": "t-c55d5271-824d-4aff-8b7a-e09ae2505807",
+      "matiere": "Général",
+      "titre": "checker exo 13 Joulak",
+      "deadline": "2026-12-02",
+      "statut": "à faire",
+      "devoir": true
     }
   ],
   "emploi_du_temps": {
