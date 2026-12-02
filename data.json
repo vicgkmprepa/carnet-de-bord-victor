@@ -528,6 +528,14 @@
       "deadline": "2026-12-02",
       "statut": "à faire",
       "devoir": true
+    },
+    {
+      "id": "t-147b0a5f-8b7b-430f-8254-2fd2100fc4df",
+      "matiere": "Général",
+      "titre": "MATHS PIERSON DEVOIRS ??",
+      "deadline": "2026-12-02",
+      "statut": "à faire",
+      "devoir": true
     }
   ],
   "emploi_du_temps": {
