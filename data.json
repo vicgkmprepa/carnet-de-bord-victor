@@ -1559,9 +1559,9 @@
     },
     {
       "statut": "vu_dst",
-      "correction": "",
-      "typeCorrection": "",
-      "note": null,
+      "correction": "Correction de Tenaillon",
+      "typeCorrection": "Correction complète",
+      "note": 11,
       "revisions": [
         {
           "id": "rev-34deae7c-91c4-4159-9411-eb1608670265",
