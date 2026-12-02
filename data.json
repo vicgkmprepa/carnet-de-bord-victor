@@ -536,6 +536,14 @@
       "deadline": "2026-12-02",
       "statut": "à faire",
       "devoir": true
+    },
+    {
+      "id": "t-d8d4af2a-7bcc-464f-af6c-33c7087dd13a",
+      "matiere": "Général",
+      "titre": "jn",
+      "deadline": "2026-12-03",
+      "statut": "à faire",
+      "devoir": false
     }
   ],
   "emploi_du_temps": {
