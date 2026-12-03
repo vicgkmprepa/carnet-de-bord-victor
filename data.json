@@ -13918,7 +13918,7 @@
       "contenu": "Jeudi 3 décembre : Apprentissage TT Mers (0h20) + Apprentissage France (0h24) + 8x8"
     },
     {
-      "statut": "planifie",
+      "statut": "realise",
       "theme": "Probabilités",
       "estCours": false,
       "devoirIds": [],
@@ -13927,7 +13927,8 @@
       "debut": "18:00",
       "fin": "19:00",
       "matiere": "Maths",
-      "titre": "Exercice 13 Joulak"
+      "titre": "Exercice 13 Joulak",
+      "contenu": ""
     },
     {
       "statut": "planifie",
