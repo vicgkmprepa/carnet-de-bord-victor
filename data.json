@@ -522,20 +522,20 @@
       "faitLe": "2026-11-23"
     },
     {
+      "devoir": true,
       "id": "t-c55d5271-824d-4aff-8b7a-e09ae2505807",
       "matiere": "Général",
       "titre": "checker exo 13 Joulak",
       "deadline": "2026-12-02",
-      "statut": "à faire",
-      "devoir": true
+      "statut": "à faire"
     },
     {
+      "devoir": true,
       "id": "t-147b0a5f-8b7b-430f-8254-2fd2100fc4df",
       "matiere": "Général",
       "titre": "MATHS PIERSON DEVOIRS ??",
       "deadline": "2026-12-02",
-      "statut": "à faire",
-      "devoir": true
+      "statut": "à faire"
     }
   ],
   "emploi_du_temps": {
@@ -13887,7 +13887,7 @@
       "contenu": "EM 2021"
     },
     {
-      "statut": "planifie",
+      "statut": "realise",
       "theme": "",
       "estCours": false,
       "devoirIds": [],
