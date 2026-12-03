@@ -520,6 +520,14 @@
       "deadline": "2026-11-19",
       "statut": "fait",
       "faitLe": "2026-11-23"
+    },
+    {
+      "id": "t-6f938bf5-fae2-4cdb-8ed0-bca140804646",
+      "matiere": "HGG",
+      "titre": "Géographie et géoéco des minerais critiques : terminer fichage",
+      "deadline": "2026-12-03",
+      "statut": "à faire",
+      "devoir": true
     }
   ],
   "emploi_du_temps": {
