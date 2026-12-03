@@ -14750,18 +14750,6 @@
       "fin": "15:40",
       "matiere": "Anglais",
       "titre": "Fichage"
-    },
-    {
-      "statut": "planifie",
-      "theme": "",
-      "estCours": false,
-      "devoirIds": [],
-      "id": "sp-b244669b-cc2d-47dd-9ea5-cac3e8b15e67",
-      "date": "2026-12-11",
-      "debut": "21:30",
-      "fin": "22:45",
-      "matiere": "Général",
-      "titre": ""
     }
   ],
   "geopolitique_revisions": [
