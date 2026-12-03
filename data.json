@@ -2750,8 +2750,8 @@
       "contenu": ""
     },
     {
-      "statut": "realise",
-      "theme": "Analyse",
+      "statut": "planifie",
+      "theme": "",
       "estCours": false,
       "devoirIds": [],
       "id": "sp-3f1c3eb1-8a8d-43ce-b7f0-cf835e0d6b8c",
