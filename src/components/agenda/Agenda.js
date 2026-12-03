@@ -422,6 +422,7 @@ export function Agenda({ initialDate }) {
             setModalSession(null);
             openEditSession(modalSession);
           }}
+          onSetTheme=${(theme) => updateSessionPonctuelle(modalSession.id, { theme })}
         />
       `}
 
@@ -476,6 +477,7 @@ export function Agenda({ initialDate }) {
             onUpdateContenu=${(contenu) => updateSeanceContenu(modalCreneau.id, semaineDuCreneau, contenu)}
             onToggleCoursAnnule=${() => toggleCoursAnnule(modalCreneau.id, semaineDuCreneau)}
             onClearSeance=${() => clearSeance(modalCreneau.id, semaineDuCreneau)}
+            onSetTheme=${(theme) => updateCreneau(modalCreneau.id, { theme })}
           />
         `;
       })()}

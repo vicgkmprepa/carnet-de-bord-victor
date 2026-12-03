@@ -1,6 +1,6 @@
 import { useState, useRef } from "../../lib/react.js";
 import { html } from "../../lib/htm.js";
-import { SUBJECT_TABS, subjectLabel, itemLabel } from "../../lib/subjectMapping.js";
+import { SUBJECT_TABS, subjectLabel, itemLabel, MATHS_THEMES, MATHS_THEME_COLORS } from "../../lib/subjectMapping.js";
 import { formatWeekRangeFr } from "../../lib/scheduleUtils.js";
 
 const ANNULE = "__annule__";
@@ -22,11 +22,16 @@ export function SeanceModal({
   onUpdateContenu,
   onToggleCoursAnnule,
   onClearSeance,
+  onSetTheme,
 }) {
   const [matiereReelle, setMatiereReelle] = useState(
     seance?.statut === "annule" ? ANNULE : seance?.matiereReelle || creneau.matiere
   );
   const [contenu, setContenu] = useState(seance?.contenu || "");
+  // Si le créneau est en Maths sans thème renseigné, on le demande au moment de
+  // valider plutôt que de laisser le thème vide : demandeTheme bascule l'écran
+  // de validation vers ce choix, la validation réelle n'ayant lieu qu'ensuite.
+  const [demandeTheme, setDemandeTheme] = useState(false);
   // ⌘+Entrée seul enregistre le contenu ; un second ⌘+Entrée dans la foulée
   // (même principe de désambiguïsation que le simple/double-clic sur une case
   // de l'agenda, cf. WeekGrid) valide la séance à la place.
@@ -36,6 +41,22 @@ export function SeanceModal({
   const quand = `${creneau.jour.charAt(0).toUpperCase()}${creneau.jour.slice(1)} ${creneau.debut}–${creneau.fin} · semaine du ${formatWeekRangeFr(semaine).split("–")[0].trim()}`;
   const estAnnulee = matiereReelle === ANNULE;
   const matiereChangee = !estAnnulee && matiereReelle !== creneau.matiere;
+  const themeManquant = !estAnnulee && !matiereChangee && creneau.matiere === "Maths" && !creneau.theme;
+
+  const validerTravail = () => {
+    if (themeManquant) {
+      setDemandeTheme(true);
+      return;
+    }
+    onSetTravailRealise(matiereChangee ? matiereReelle : null, contenu);
+    onClose();
+  };
+
+  const choisirThemeEtValider = (theme) => {
+    onSetTheme(theme);
+    onSetTravailRealise(matiereChangee ? matiereReelle : null, contenu);
+    onClose();
+  };
 
   return html`
     <div class="fixed inset-0 bg-slate-900/40 flex items-center justify-center z-50 p-4" onClick=${onClose}>
@@ -79,6 +100,27 @@ export function SeanceModal({
         `}
 
         ${creneau.type === "travail" &&
+        demandeTheme &&
+        html`
+          <p class="text-sm text-slate-600 mb-3">Quel thème as-tu travaillé ?</p>
+          <div class="flex flex-wrap gap-2 mb-4">
+            ${MATHS_THEMES.map(
+              (t) => html`
+                <button
+                  class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-medium border border-slate-200 text-slate-700 hover:bg-slate-50"
+                  onClick=${() => choisirThemeEtValider(t)}
+                >
+                  <span class="inline-block h-2 w-2 rounded-full shrink-0" style=${{ backgroundColor: MATHS_THEME_COLORS[t] }}></span>
+                  ${t}
+                </button>
+              `
+            )}
+          </div>
+          <button class="text-xs text-slate-500 hover:text-slate-700" onClick=${() => setDemandeTheme(false)}>Retour</button>
+        `}
+
+        ${creneau.type === "travail" &&
+        !demandeTheme &&
         html`
           <label class="text-sm text-slate-600 block mb-1">
             Contenu de la séance (optionnel)
@@ -94,10 +136,7 @@ export function SeanceModal({
                 if (cmdEnterTimer.current) {
                   clearTimeout(cmdEnterTimer.current);
                   cmdEnterTimer.current = null;
-                  if (!estAnnulee) {
-                    onSetTravailRealise(matiereChangee ? matiereReelle : null, contenu);
-                    onClose();
-                  }
+                  if (!estAnnulee) validerTravail();
                 } else {
                   cmdEnterTimer.current = setTimeout(() => {
                     cmdEnterTimer.current = null;
@@ -145,9 +184,12 @@ export function SeanceModal({
                 estAnnulee ? "bg-red-600 hover:bg-red-700" : "bg-slate-900 hover:bg-slate-800"
               }`}
               onClick=${() => {
-                if (estAnnulee) onToggleCoursAnnule();
-                else onSetTravailRealise(matiereChangee ? matiereReelle : null, contenu);
-                onClose();
+                if (estAnnulee) {
+                  onToggleCoursAnnule();
+                  onClose();
+                } else {
+                  validerTravail();
+                }
               }}
             >
               ${estAnnulee ? "Marquer annulée" : seance?.statut === "realise" ? "Mettre à jour" : "Marquer réalisée"}

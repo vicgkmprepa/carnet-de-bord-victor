@@ -522,12 +522,12 @@
       "faitLe": "2026-11-23"
     },
     {
+      "devoir": true,
       "id": "t-6f938bf5-fae2-4cdb-8ed0-bca140804646",
       "matiere": "HGG",
       "titre": "Géographie et géoéco des minerais critiques : terminer fichage",
       "deadline": "2026-12-03",
-      "statut": "à faire",
-      "devoir": true
+      "statut": "à faire"
     }
   ],
   "emploi_du_temps": {
@@ -2750,8 +2750,8 @@
       "contenu": ""
     },
     {
-      "statut": "planifie",
-      "theme": "",
+      "statut": "realise",
+      "theme": "Analyse",
       "estCours": false,
       "devoirIds": [],
       "id": "sp-3f1c3eb1-8a8d-43ce-b7f0-cf835e0d6b8c",
@@ -14752,15 +14752,16 @@
       "titre": "Fichage"
     },
     {
+      "statut": "planifie",
+      "theme": "",
+      "estCours": false,
+      "devoirIds": [],
       "id": "sp-b244669b-cc2d-47dd-9ea5-cac3e8b15e67",
       "date": "2026-12-11",
       "debut": "22:15",
       "fin": "23:30",
       "matiere": "Général",
-      "titre": "",
-      "theme": "",
-      "statut": "planifie",
-      "estCours": false
+      "titre": ""
     }
   ],
   "geopolitique_revisions": [

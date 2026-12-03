@@ -1,6 +1,6 @@
 import { useState, useRef } from "../../lib/react.js";
 import { html } from "../../lib/htm.js";
-import { itemLabel } from "../../lib/subjectMapping.js";
+import { itemLabel, MATHS_THEMES, MATHS_THEME_COLORS } from "../../lib/subjectMapping.js";
 import { formatDateFr } from "../../lib/dateUtils.js";
 
 // Popup pour une session de travail ponctuelle — même principe que SeanceModal
@@ -16,16 +16,37 @@ export function SessionModal({
   devoirsExistants,
   onToggleDevoirFait,
   onEdit,
+  onSetTheme,
 }) {
   const done = session.statut === "realise";
   const titre = itemLabel(session.matiere, session.theme, session.titre);
   const [contenu, setContenu] = useState(session.contenu || "");
   const [devoirInput, setDevoirInput] = useState("");
   const [devoirsAjoutes, setDevoirsAjoutes] = useState([]);
+  // Si la session est en Maths sans thème renseigné, on le demande au moment de
+  // la marquer réalisée plutôt que de laisser le thème vide.
+  const [demandeTheme, setDemandeTheme] = useState(false);
   // ⌘+Entrée seul enregistre le contenu ; un second ⌘+Entrée dans la foulée
   // (même principe de désambiguïsation que le simple/double-clic sur une case
   // de l'agenda, cf. WeekGrid) valide la séance à la place.
   const cmdEnterTimer = useRef(null);
+
+  const themeManquant = !done && session.matiere === "Maths" && !session.theme;
+
+  const validerRealisee = () => {
+    if (themeManquant) {
+      setDemandeTheme(true);
+      return;
+    }
+    onToggleRealisee(contenu);
+    onClose();
+  };
+
+  const choisirThemeEtValider = (theme) => {
+    onSetTheme(theme);
+    onToggleRealisee(contenu);
+    onClose();
+  };
 
   const ajouterDevoir = () => {
     const t = devoirInput.trim();
@@ -55,10 +76,7 @@ export function SessionModal({
               if (cmdEnterTimer.current) {
                 clearTimeout(cmdEnterTimer.current);
                 cmdEnterTimer.current = null;
-                if (!session.estCours) {
-                  onToggleRealisee(contenu);
-                  onClose();
-                }
+                if (!session.estCours) validerRealisee();
               } else {
                 cmdEnterTimer.current = setTimeout(() => {
                   cmdEnterTimer.current = null;
@@ -130,6 +148,27 @@ export function SessionModal({
         `}
 
         ${!session.estCours &&
+        demandeTheme &&
+        html`
+          <p class="text-sm text-slate-600 mb-3">Quel thème as-tu travaillé ?</p>
+          <div class="flex flex-wrap gap-2 mb-4">
+            ${MATHS_THEMES.map(
+              (t) => html`
+                <button
+                  class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-medium border border-slate-200 text-slate-700 hover:bg-slate-50"
+                  onClick=${() => choisirThemeEtValider(t)}
+                >
+                  <span class="inline-block h-2 w-2 rounded-full shrink-0" style=${{ backgroundColor: MATHS_THEME_COLORS[t] }}></span>
+                  ${t}
+                </button>
+              `
+            )}
+          </div>
+          <button class="text-xs text-slate-500 hover:text-slate-700" onClick=${() => setDemandeTheme(false)}>Retour</button>
+        `}
+
+        ${!session.estCours &&
+        !demandeTheme &&
         html`
           <p class="text-sm text-slate-600 mb-4">
             ${done ? "Cette session est marquée réalisée." : "Cette session a-t-elle été réalisée ?"}
@@ -139,8 +178,12 @@ export function SessionModal({
               done ? "bg-slate-500 hover:bg-slate-600" : "bg-slate-900 hover:bg-slate-800"
             }`}
             onClick=${() => {
-              onToggleRealisee(contenu);
-              onClose();
+              if (done) {
+                onToggleRealisee(contenu);
+                onClose();
+              } else {
+                validerRealisee();
+              }
             }}
           >
             ${done ? "Marquer non réalisée" : "Oui, marquer réalisée"}
