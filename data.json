@@ -14762,8 +14762,9 @@
       "matiere": "HGG",
       "titre": "",
       "theme": "",
-      "statut": "planifie",
-      "estCours": false
+      "statut": "realise",
+      "estCours": false,
+      "contenu": ""
     }
   ],
   "geopolitique_revisions": [
