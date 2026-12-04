@@ -14003,7 +14003,7 @@
       "contenu": "15 minutes de cours d'Algèbre"
     },
     {
-      "statut": "planifie",
+      "statut": "realise",
       "theme": "",
       "estCours": false,
       "devoirIds": [],
@@ -14013,7 +14013,7 @@
       "fin": "21:30",
       "matiere": "CG",
       "titre": "",
-      "contenu": "30 min : apprentissage \n30 min : mise en commun ou rédaction d'une sous-partie et correction"
+      "contenu": "Bloc 4 : 10 œuvres × 6 min (1h) · Volume 1 (Définitions) : 30 min"
     },
     {
       "statut": "planifie",
