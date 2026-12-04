@@ -13944,7 +13944,7 @@
       "contenu": "débordement jusqu'à 30 minutes pour finir l'exercice 13"
     },
     {
-      "statut": "planifie",
+      "statut": "realise",
       "theme": "Annale",
       "estCours": false,
       "devoirIds": [],
