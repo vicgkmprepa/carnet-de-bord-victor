@@ -604,6 +604,13 @@
       "debut": "17:00",
       "fin": "18:00",
       "titre": "Cours Joulak - exercice 5"
+    },
+    {
+      "id": "evt-51a6db85-b506-444c-9e03-f03f919c5d62",
+      "date": "2026-12-07",
+      "debut": "18:00",
+      "fin": "18:30",
+      "titre": "Apéro des 100 premiers"
     }
   ],
   "colles": [
