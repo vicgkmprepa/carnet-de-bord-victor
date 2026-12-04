@@ -14716,7 +14716,7 @@
       "contenu": "Correction"
     },
     {
-      "statut": "planifie",
+      "statut": "realise",
       "theme": "Probabilités",
       "estCours": false,
       "devoirIds": [],
@@ -14725,7 +14725,8 @@
       "debut": "15:00",
       "fin": "16:00",
       "matiere": "Maths",
-      "titre": "VISIO"
+      "titre": "VISIO",
+      "contenu": ""
     },
     {
       "statut": "realise",
