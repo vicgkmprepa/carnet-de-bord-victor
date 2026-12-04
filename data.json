@@ -13957,7 +13957,7 @@
       "contenu": "M2 Joulak 2025"
     },
     {
-      "statut": "planifie",
+      "statut": "realise",
       "theme": "",
       "estCours": false,
       "devoirIds": [],
@@ -13966,7 +13966,8 @@
       "debut": "11:45",
       "fin": "13:00",
       "matiere": "Espagnol",
-      "titre": ""
+      "titre": "",
+      "contenu": ""
     },
     {
       "statut": "planifie",
