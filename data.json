@@ -14753,6 +14753,17 @@
       "fin": "15:40",
       "matiere": "Anglais",
       "titre": "Fichage"
+    },
+    {
+      "id": "sp-d1e9d4b6-5999-4984-a99f-595efa534925",
+      "date": "2026-12-04",
+      "debut": "16:30",
+      "fin": "17:00",
+      "matiere": "HGG",
+      "titre": "",
+      "theme": "",
+      "statut": "planifie",
+      "estCours": false
     }
   ],
   "geopolitique_revisions": [
