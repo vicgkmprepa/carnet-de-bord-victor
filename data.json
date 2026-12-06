@@ -14030,7 +14030,7 @@
     },
     {
       "statut": "realise",
-      "theme": "Probabilités",
+      "theme": "Algèbre",
       "estCours": false,
       "devoirIds": [],
       "id": "sp-44436911-90d1-492f-adb9-faf7a365075e",
@@ -14038,7 +14038,7 @@
       "debut": "13:00",
       "fin": "15:00",
       "matiere": "Maths",
-      "titre": "Bloc sur un thème ciblé",
+      "titre": "Bloc sur un thème ciblé - eq diff",
       "contenu": "Equa diff Joulak"
     },
     {
