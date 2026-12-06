@@ -14016,7 +14016,7 @@
       "contenu": "Bloc 4 : 10 œuvres × 6 min (1h) · Volume 1 (Définitions) : 30 min"
     },
     {
-      "statut": "planifie",
+      "statut": "realise",
       "theme": "",
       "estCours": false,
       "devoirIds": [],
@@ -14025,7 +14025,8 @@
       "debut": "08:00",
       "fin": "12:00",
       "matiere": "Anglais",
-      "titre": ""
+      "titre": "",
+      "contenu": ""
     },
     {
       "statut": "planifie",
