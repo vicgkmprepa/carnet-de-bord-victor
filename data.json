@@ -14297,7 +14297,8 @@
       "debut": "20:00",
       "fin": "23:30",
       "matiere": "Maths",
-      "titre": ""
+      "titre": "",
+      "contenu": "CB3 EDHEC Joulak"
     },
     {
       "statut": "planifie",
@@ -14762,15 +14763,16 @@
       "titre": "Fichage"
     },
     {
+      "statut": "realise",
+      "theme": "",
+      "estCours": false,
+      "devoirIds": [],
       "id": "sp-d1e9d4b6-5999-4984-a99f-595efa534925",
       "date": "2026-12-04",
       "debut": "16:30",
       "fin": "17:00",
       "matiere": "HGG",
       "titre": "",
-      "theme": "",
-      "statut": "realise",
-      "estCours": false,
       "contenu": ""
     }
   ],
