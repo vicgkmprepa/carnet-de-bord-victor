@@ -14770,6 +14770,17 @@
       "matiere": "HGG",
       "titre": "",
       "contenu": ""
+    },
+    {
+      "id": "sp-c505dba0-5ca9-4fb1-83dd-818d07450f60",
+      "date": "2026-12-08",
+      "debut": "08:00",
+      "fin": "12:10",
+      "matiere": "Maths",
+      "titre": "",
+      "theme": "",
+      "statut": "planifie",
+      "estCours": false
     }
   ],
   "geopolitique_revisions": [
