@@ -14120,7 +14120,7 @@
       "contenu": "6 décembre 2026 : correction du DS fait le 5 décembre 2026"
     },
     {
-      "statut": "planifie",
+      "statut": "realise",
       "theme": "",
       "estCours": false,
       "devoirIds": [],
@@ -14129,7 +14129,8 @@
       "debut": "07:00",
       "fin": "08:05",
       "matiere": "HGG",
-      "titre": ""
+      "titre": "",
+      "contenu": "Apprentissage TT Mondialisation (0h15) + Apprentissage EDC MO (0h40) + Apprentissage TT Géoéconomie (0h10)"
     },
     {
       "statut": "planifie",
