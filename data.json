@@ -14229,8 +14229,8 @@
       "devoirIds": [],
       "id": "sp-91d4e4cb-b9e7-443c-a79e-c08b0b66af8b",
       "date": "2026-12-08",
-      "debut": "20:00",
-      "fin": "21:30",
+      "debut": "20:30",
+      "fin": "22:00",
       "matiere": "Maths",
       "titre": "Devoirs de Maths",
       "contenu": "15 minutes de cours d'Analyse"
@@ -14774,27 +14774,29 @@
       "contenu": ""
     },
     {
+      "statut": "realise",
+      "theme": "",
+      "estCours": false,
+      "devoirIds": [],
       "id": "sp-f5de5b3b-5ed2-4d35-b857-0f0e560544d6",
       "date": "2026-12-08",
       "debut": "08:15",
       "fin": "10:20",
       "matiere": "HGG",
       "titre": "",
-      "theme": "",
-      "statut": "realise",
-      "estCours": false,
       "contenu": ""
     },
     {
+      "statut": "planifie",
+      "theme": "",
+      "estCours": false,
+      "devoirIds": [],
       "id": "sp-0efbddec-29f6-4c7b-b278-ab7f40af0f3a",
       "date": "2026-12-08",
       "debut": "10:30",
       "fin": "12:00",
       "matiere": "Maths",
       "titre": "",
-      "theme": "",
-      "statut": "planifie",
-      "estCours": false,
       "contenu": "Point sur la correction du DST\nPoint sur le programme du CB\nPoint sur les eq diff"
     }
   ],
