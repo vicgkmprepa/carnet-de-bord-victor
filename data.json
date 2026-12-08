@@ -119,10 +119,10 @@
           "causes_erreur": []
         }
       ],
-      "classement_section": null,
-      "effectif_section": null,
-      "classement_promo": null,
-      "effectif_promo": null
+      "classement_section": 1,
+      "effectif_section": 150,
+      "classement_promo": 1,
+      "effectif_promo": 235
     },
     {
       "id": "cb-a35c84c7-ede8-4038-a9d0-67be17491ec2",
