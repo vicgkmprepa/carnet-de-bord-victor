@@ -14211,7 +14211,7 @@
       "contenu": "30 min : reprise d'hier\n35 minutes : 3 nouveaux auteurs"
     },
     {
-      "statut": "planifie",
+      "statut": "realise",
       "theme": "",
       "estCours": false,
       "devoirIds": [],
@@ -14220,7 +14220,8 @@
       "debut": "18:00",
       "fin": "19:00",
       "matiere": "Anglais",
-      "titre": ""
+      "titre": "",
+      "contenu": ""
     },
     {
       "statut": "planifie",
