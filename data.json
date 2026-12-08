@@ -14792,7 +14792,8 @@
       "titre": "",
       "theme": "",
       "statut": "planifie",
-      "estCours": false
+      "estCours": false,
+      "contenu": "Point sur la correction du DST\nPoint sur le programme du CB\nPoint sur les eq diff"
     }
   ],
   "geopolitique_revisions": [
