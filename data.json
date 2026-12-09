@@ -6265,18 +6265,6 @@
       "theme": "",
       "estCours": true,
       "devoirIds": [],
-      "id": "sp-1f746d0d-7f25-49d3-92d7-51e13c20f3a3",
-      "date": "2026-12-09",
-      "debut": "12:10",
-      "fin": "13:05",
-      "matiere": "HGG",
-      "titre": ""
-    },
-    {
-      "statut": "planifie",
-      "theme": "",
-      "estCours": true,
-      "devoirIds": [],
       "id": "sp-39caf9a4-dad7-40df-82d8-895280b02e41",
       "date": "2026-12-10",
       "debut": "08:15",
