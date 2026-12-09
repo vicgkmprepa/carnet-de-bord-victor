@@ -14784,6 +14784,17 @@
       "theme": "Annale",
       "statut": "planifie",
       "estCours": false
+    },
+    {
+      "id": "sp-c628f876-5227-4a5b-841c-b04627b53f5d",
+      "date": "2026-12-09",
+      "debut": "14:50",
+      "fin": "15:40",
+      "matiere": "Maths",
+      "titre": "",
+      "theme": "",
+      "statut": "planifie",
+      "estCours": false
     }
   ],
   "geopolitique_revisions": [
