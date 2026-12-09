@@ -14785,6 +14785,17 @@
       "statut": "planifie",
       "estCours": false,
       "contenu": "Schémas"
+    },
+    {
+      "id": "sp-eeaa1856-34bb-4ba2-b48b-2c78d8a178c3",
+      "date": "2026-12-09",
+      "debut": "11:10",
+      "fin": "12:15",
+      "matiere": "Maths",
+      "titre": "",
+      "theme": "",
+      "statut": "planifie",
+      "estCours": false
     }
   ],
   "geopolitique_revisions": [
