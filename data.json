@@ -14760,8 +14760,9 @@
       "matiere": "HGG",
       "titre": "",
       "theme": "",
-      "statut": "planifie",
-      "estCours": false
+      "statut": "realise",
+      "estCours": false,
+      "contenu": ""
     },
     {
       "id": "sp-a760c9d5-0e89-498b-8285-f92741c871d5",
