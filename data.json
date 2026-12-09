@@ -14795,7 +14795,8 @@
       "titre": "",
       "theme": "",
       "statut": "planifie",
-      "estCours": false
+      "estCours": false,
+      "contenu": "Schémas"
     }
   ],
   "geopolitique_revisions": [
