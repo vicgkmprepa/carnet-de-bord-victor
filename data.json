@@ -529,6 +529,14 @@
       "deadline": "2026-12-03",
       "statut": "fait",
       "faitLe": "2026-12-08"
+    },
+    {
+      "id": "t-14b7d9b6-c577-4bbd-b973-49669c5f4c3c",
+      "matiere": "Maths",
+      "titre": "Temps de reprise des copies + cahier dans révisions",
+      "deadline": "2026-12-09",
+      "statut": "à faire",
+      "devoir": true
     }
   ],
   "emploi_du_temps": {
