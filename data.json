@@ -1603,6 +1603,18 @@
       "date": "2026-11-22",
       "theme": "",
       "remarque": ""
+    },
+    {
+      "id": "suj-5bee482d-e4ab-4adc-9891-9bea89cf42c8",
+      "sujet": "La frontière de l'humanité",
+      "date": "2026-12-10",
+      "theme": "",
+      "remarque": "",
+      "statut": "a_faire",
+      "correction": "",
+      "typeCorrection": "",
+      "note": null,
+      "revisions": []
     }
   ],
   "epreuves_cb": [
