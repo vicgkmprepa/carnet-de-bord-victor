@@ -14336,7 +14336,7 @@
       "contenu": "15 minutes de cours de Probabilités"
     },
     {
-      "statut": "planifie",
+      "statut": "realise",
       "theme": "",
       "estCours": false,
       "devoirIds": [],
@@ -14345,7 +14345,8 @@
       "debut": "20:30",
       "fin": "21:30",
       "matiere": "Anglais",
-      "titre": ""
+      "titre": "",
+      "contenu": ""
     },
     {
       "statut": "planifie",
