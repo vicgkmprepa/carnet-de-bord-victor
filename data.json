@@ -14386,7 +14386,7 @@
       "contenu": "15 minutes de cours d'Algèbre"
     },
     {
-      "statut": "planifie",
+      "statut": "realise",
       "theme": "",
       "estCours": false,
       "devoirIds": [],
@@ -14396,7 +14396,7 @@
       "fin": "21:00",
       "matiere": "CG",
       "titre": "",
-      "contenu": "30 min : apprentissage \n30 min : mise en commun ou rédaction d'une sous-partie et correction"
+      "contenu": ""
     },
     {
       "statut": "planifie",
