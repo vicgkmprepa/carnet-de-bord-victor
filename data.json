@@ -14424,7 +14424,7 @@
       "titre": ""
     },
     {
-      "statut": "planifie",
+      "statut": "realise",
       "theme": "Probabilités",
       "estCours": false,
       "devoirIds": [],
@@ -14433,7 +14433,8 @@
       "debut": "22:00",
       "fin": "23:00",
       "matiere": "Maths",
-      "titre": ""
+      "titre": "",
+      "contenu": ""
     },
     {
       "statut": "realise",
