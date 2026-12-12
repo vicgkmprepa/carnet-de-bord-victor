@@ -14652,7 +14652,7 @@
       "titre": ""
     },
     {
-      "statut": "planifie",
+      "statut": "realise",
       "theme": "",
       "estCours": false,
       "devoirIds": [],
@@ -14661,7 +14661,8 @@
       "debut": "15:30",
       "fin": "16:30",
       "matiere": "CG",
-      "titre": ""
+      "titre": "",
+      "contenu": ""
     },
     {
       "statut": "planifie",
