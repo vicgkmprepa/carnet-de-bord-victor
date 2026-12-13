@@ -14632,8 +14632,8 @@
       "contenu": "Relire Rapport sur le dernier CB (0h30) + Lecture rapport de jury 2026 (0h20) + Fiches TLDR (0h30) + Vérification connaissance Q2 IA (0h10)"
     },
     {
-      "statut": "planifie",
-      "theme": "",
+      "statut": "realise",
+      "theme": "Analyse",
       "estCours": false,
       "devoirIds": [],
       "id": "sp-35579e50-0b4e-4ae2-9575-7b8fd634f0cd",
@@ -14641,7 +14641,8 @@
       "debut": "16:15",
       "fin": "19:30",
       "matiere": "Maths",
-      "titre": ""
+      "titre": "",
+      "contenu": ""
     },
     {
       "statut": "planifie",
