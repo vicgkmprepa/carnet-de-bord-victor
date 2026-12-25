@@ -38,6 +38,30 @@ export async function fetchSnapshotMeta() {
   }
 }
 
+// Numéro de version actuellement chargé dans cet onglet (dernier reçu via
+// loadData/saveData) — sert à comparer avec fetchServerVersion() pour savoir
+// si un autre appareil (ou cette même app servie en direct par server.py,
+// atteinte via Wi-Fi local ou le VPN Tailscale) a sauvegardé entretemps.
+export function getLoadedVersion() {
+  return currentVersion;
+}
+
+// Équivalent, pour l'app servie en direct (pas la copie figée publiée), de
+// fetchSnapshotMeta() ci-dessus : une requête minuscule (pas de lecture du
+// fichier data.json côté serveur, juste le numéro de version en mémoire) pour
+// détecter qu'une sauvegarde plus récente existe, sans retélécharger tout
+// data.json à chaque sondage.
+export async function fetchServerVersion() {
+  try {
+    const res = await fetch("/api/version", { cache: "no-store" });
+    if (!res.ok) return null;
+    const payload = await res.json();
+    return payload.version != null ? String(payload.version) : null;
+  } catch {
+    return null;
+  }
+}
+
 export async function saveData(data, { force = false } = {}) {
   const headers = { "Content-Type": "application/json" };
   if (currentVersion != null) headers["X-Data-Version"] = currentVersion;

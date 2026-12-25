@@ -1,6 +1,6 @@
 import React, { createContext, useContext, useEffect, useRef, useState } from "../lib/react.js";
 import { html } from "../lib/htm.js";
-import { loadData, saveData, fetchSnapshotMeta } from "../lib/api.js";
+import { loadData, saveData, fetchSnapshotMeta, fetchServerVersion, getLoadedVersion } from "../lib/api.js";
 import { makeId } from "../lib/id.js";
 import { CB_MATIERES } from "../lib/subjectMapping.js";
 import { todayStr } from "../lib/dateUtils.js";
@@ -122,6 +122,13 @@ export function DataProvider({ children }) {
 
   const saveTimer = useRef(null);
   const isFirstLoad = useRef(true);
+  // Lu par le sondage de version ci-dessous (useEffect à dépendances [], donc
+  // son closure ne voit jamais les saveStatus suivants sans cette ref) pour ne
+  // jamais recharger pendant qu'une sauvegarde de cet onglet est en vol.
+  const saveStatusRef = useRef(saveStatus);
+  useEffect(() => {
+    saveStatusRef.current = saveStatus;
+  }, [saveStatus]);
   // Pile des états précédents, pour pouvoir annuler une manip malheureuse (pas
   // de bascule directe possible sinon — une fausse manip est enregistrée comme
   // n'importe quel autre changement, sans confirmation). Une ref plutôt qu'un
@@ -188,6 +195,41 @@ export function DataProvider({ children }) {
         setSnapshotAt(meta.snapshotAt);
       } catch {
         // Tant pis pour cette fois — on retentera à la prochaine sonde.
+      }
+    };
+
+    const timer = setInterval(sonder, INTERVALLE_MS);
+    const onVisible = () => {
+      if (document.visibilityState === "visible") sonder();
+    };
+    document.addEventListener("visibilitychange", onVisible);
+    return () => {
+      clearInterval(timer);
+      document.removeEventListener("visibilitychange", onVisible);
+    };
+  }, []);
+
+  // App en direct (servie par server.py, pas la copie figée publiée) : sans ce
+  // sondage, un onglet resté ouvert (ex. sur le téléphone, via le VPN
+  // Tailscale, pendant qu'une modif est faite sur le Mac) ne voyait jamais les
+  // changements faits ailleurs tant qu'il n'essayait pas lui-même d'enregistrer
+  // (le 409 "version_conflict" ne se déclenche qu'à CE moment-là). On ne
+  // recharge que si rien n'est en cours de saisie/sauvegarde dans CET onglet
+  // (saveStatusRef + saveTimer), pour ne jamais écraser une modification en vol.
+  useEffect(() => {
+    if (READ_ONLY) return;
+    const INTERVALLE_MS = 20000;
+
+    const sonder = async () => {
+      if (saveStatusRef.current === "saving" || saveTimer.current) return;
+      const serverVersion = await fetchServerVersion();
+      if (!serverVersion || serverVersion === getLoadedVersion()) return;
+      try {
+        const fresh = await loadData();
+        isFirstLoad.current = true;
+        setDataRaw(normalize(fresh));
+      } catch {
+        // Tant pis pour cette fois — on retentera au prochain sondage.
       }
     };
 
