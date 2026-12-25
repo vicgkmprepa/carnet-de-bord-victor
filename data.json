@@ -537,14 +537,6 @@
       "titre": "Temps de reprise des copies + cahier dans révisions",
       "deadline": "2026-12-09",
       "statut": "à faire"
-    },
-    {
-      "id": "tache-test-autorefresh-080ac08c",
-      "matiere": "Général",
-      "titre": "TEST AUTOREFRESH - a supprimer",
-      "deadline": null,
-      "statut": "à faire",
-      "devoir": false
     }
   ],
   "emploi_du_temps": {
