@@ -14837,69 +14837,69 @@
       "titre": ""
     },
     {
-      "id": "sp-9734289d-44d4-4fa3-a997-07824f1b578a",
-      "date": "2026-12-26",
-      "debut": "08:30",
-      "fin": "10:30",
-      "matiere": "CG",
-      "titre": "Philosophie",
+      "statut": "planifie",
       "theme": "",
       "estCours": true,
-      "statut": "planifie",
-      "contenu": "",
-      "devoirIds": []
+      "devoirIds": [],
+      "id": "sp-9734289d-44d4-4fa3-a997-07824f1b578a",
+      "date": "2026-12-26",
+      "debut": "12:30",
+      "fin": "14:30",
+      "matiere": "CG",
+      "titre": "Philosophie",
+      "contenu": ""
     },
     {
+      "statut": "planifie",
+      "theme": "",
+      "estCours": true,
+      "devoirIds": [],
       "id": "sp-fb13f9f9-7d33-4c2a-b0dc-6dd4c4f05414",
       "date": "2026-12-27",
       "debut": "08:30",
       "fin": "10:30",
       "matiere": "CG",
       "titre": "Philosophie",
-      "theme": "",
-      "estCours": true,
-      "statut": "planifie",
-      "contenu": "",
-      "devoirIds": []
+      "contenu": ""
     },
     {
+      "statut": "planifie",
+      "theme": "",
+      "estCours": true,
+      "devoirIds": [],
       "id": "sp-b9413907-332e-4889-8b7a-ad5b1a86641d",
       "date": "2026-12-28",
       "debut": "08:30",
       "fin": "10:30",
       "matiere": "CG",
       "titre": "Philosophie",
-      "theme": "",
-      "estCours": true,
-      "statut": "planifie",
-      "contenu": "",
-      "devoirIds": []
+      "contenu": ""
     },
     {
+      "statut": "planifie",
+      "theme": "",
+      "estCours": true,
+      "devoirIds": [],
       "id": "sp-9d1c4712-2bad-418a-ac7a-e333aa8e3231",
       "date": "2026-12-29",
       "debut": "08:30",
       "fin": "10:30",
       "matiere": "CG",
       "titre": "Philosophie",
-      "theme": "",
-      "estCours": true,
-      "statut": "planifie",
-      "contenu": "",
-      "devoirIds": []
+      "contenu": ""
     },
     {
+      "statut": "planifie",
+      "theme": "",
+      "estCours": true,
+      "devoirIds": [],
       "id": "sp-d03ed401-ba90-4298-aece-ad08a1d80642",
       "date": "2026-12-30",
       "debut": "08:30",
       "fin": "10:30",
       "matiere": "CG",
       "titre": "Philosophie",
-      "theme": "",
-      "estCours": true,
-      "statut": "planifie",
-      "contenu": "",
-      "devoirIds": []
+      "contenu": ""
     }
   ],
   "geopolitique_revisions": [
