@@ -537,14 +537,6 @@
       "titre": "Temps de reprise des copies + cahier dans révisions",
       "deadline": "2026-12-09",
       "statut": "à faire"
-    },
-    {
-      "id": "t-eff017a5-eacc-450c-8dca-f00b92ec6139",
-      "matiere": "Général",
-      "titre": "Test sauvegarde normale (a supprimer)",
-      "deadline": null,
-      "statut": "à faire",
-      "devoir": false
     }
   ],
   "emploi_du_temps": {
