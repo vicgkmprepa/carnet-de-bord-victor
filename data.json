@@ -537,6 +537,14 @@
       "titre": "Temps de reprise des copies + cahier dans révisions",
       "deadline": "2026-12-09",
       "statut": "à faire"
+    },
+    {
+      "id": "t-eff017a5-eacc-450c-8dca-f00b92ec6139",
+      "matiere": "Général",
+      "titre": "Test sauvegarde normale (a supprimer)",
+      "deadline": null,
+      "statut": "à faire",
+      "devoir": false
     }
   ],
   "emploi_du_temps": {
@@ -14902,48 +14910,52 @@
       "contenu": ""
     },
     {
+      "statut": "planifie",
+      "theme": "",
+      "estCours": false,
+      "devoirIds": [],
       "id": "sp-ea31df2f-f792-408c-8bf8-76554bdaba29",
       "date": "2026-12-26",
       "debut": "10:45",
       "fin": "12:45",
       "matiere": "Général",
-      "titre": "",
-      "theme": "",
-      "statut": "planifie",
-      "estCours": false
+      "titre": ""
     },
     {
+      "statut": "planifie",
+      "theme": "",
+      "estCours": false,
+      "devoirIds": [],
       "id": "sp-34293373-99e9-4dca-9c0d-f07802b498a7",
       "date": "2026-12-26",
       "debut": "14:15",
       "fin": "17:15",
       "matiere": "Général",
-      "titre": "",
-      "theme": "",
-      "statut": "planifie",
-      "estCours": false
+      "titre": ""
     },
     {
+      "statut": "planifie",
+      "theme": "",
+      "estCours": false,
+      "devoirIds": [],
       "id": "sp-a166c2f5-8fb7-472f-9ce3-0348e1301656",
       "date": "2026-12-26",
       "debut": "21:00",
       "fin": "23:00",
       "matiere": "Général",
-      "titre": "",
-      "theme": "",
-      "statut": "planifie",
-      "estCours": false
+      "titre": ""
     },
     {
+      "statut": "planifie",
+      "theme": "",
+      "estCours": false,
+      "devoirIds": [],
       "id": "sp-a02e2c7e-7fd6-42cc-bdff-df51cfa228a9",
       "date": "2026-12-26",
       "debut": "17:30",
       "fin": "19:15",
       "matiere": "Général",
-      "titre": "",
-      "theme": "",
-      "statut": "planifie",
-      "estCours": false
+      "titre": ""
     }
   ],
   "geopolitique_revisions": [
