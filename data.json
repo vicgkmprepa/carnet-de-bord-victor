@@ -15015,6 +15015,32 @@
       "statut": "planifie",
       "contenu": "",
       "devoirIds": []
+    },
+    {
+      "id": "sp-a1aa5ba6-b522-49e1-98ec-dba64995c0fe",
+      "date": "2026-12-30",
+      "debut": "18:00",
+      "fin": "19:15",
+      "matiere": "Maths",
+      "titre": "Fiche : Convergence en loi",
+      "theme": "Probabilités",
+      "estCours": false,
+      "statut": "planifie",
+      "contenu": "",
+      "devoirIds": []
+    },
+    {
+      "id": "sp-2f1c3469-9cbf-44fa-aaa6-e4edf473ba98",
+      "date": "2027-01-01",
+      "debut": "17:30",
+      "fin": "18:45",
+      "matiere": "Maths",
+      "titre": "Fiche : Convergence en loi",
+      "theme": "Probabilités",
+      "estCours": false,
+      "statut": "planifie",
+      "contenu": "",
+      "devoirIds": []
     }
   ],
   "geopolitique_revisions": [
