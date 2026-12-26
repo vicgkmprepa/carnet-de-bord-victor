@@ -1705,7 +1705,14 @@
       "correction": "",
       "typeCorrection": "",
       "note": null,
-      "revisions": []
+      "revisions": [
+        {
+          "id": "rev-51108813-698d-48ef-9c19-a9c2ecef2054",
+          "date": "2026-12-26",
+          "type": "Introduction",
+          "note": ""
+        }
+      ]
     }
   ],
   "epreuves_cb": [
