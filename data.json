@@ -1674,7 +1674,14 @@
       "correction": "",
       "typeCorrection": "",
       "note": null,
-      "revisions": []
+      "revisions": [
+        {
+          "id": "rev-2c730a52-fd34-4a3e-ac34-14e6c1da49ce",
+          "date": "2026-12-26",
+          "type": "Rédaction complète",
+          "note": ""
+        }
+      ]
     }
   ],
   "epreuves_cb": [
