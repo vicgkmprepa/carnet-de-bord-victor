@@ -15005,15 +15005,16 @@
       "titre": ""
     },
     {
+      "statut": "planifie",
+      "theme": "",
+      "estCours": false,
+      "devoirIds": [],
       "id": "sp-ae577207-2d81-4590-9f32-c16ce7ad25fd",
       "date": "2026-12-26",
       "debut": "22:30",
       "fin": "23:30",
       "matiere": "CG",
-      "titre": "",
-      "theme": "",
-      "statut": "planifie",
-      "estCours": false
+      "titre": ""
     }
   ],
   "geopolitique_revisions": [
@@ -15021,73 +15022,73 @@
       "id": "rev-ac532455-d267-4728-9b26-2ed89e807eef",
       "categorie": "aires",
       "texte": "Brésil",
-      "dernierRevu": "2026-10-29"
+      "dernierRevu": null
     },
     {
       "id": "rev-76afa447-a126-47cf-8a99-691b2d099166",
       "categorie": "aires",
       "texte": "Chine",
-      "dernierRevu": "2026-10-24"
+      "dernierRevu": null
     },
     {
       "id": "rev-5771bbf7-91d7-4c69-b13e-ec7292856002",
       "categorie": "aires",
       "texte": "France",
-      "dernierRevu": "2026-10-27"
+      "dernierRevu": null
     },
     {
       "id": "rev-e57c881b-bbff-47e8-8284-9e2941689686",
       "categorie": "aires",
       "texte": "Inde",
-      "dernierRevu": "2026-10-26"
+      "dernierRevu": null
     },
     {
       "id": "rev-53ecf659-2881-49f3-9f97-0b42a71cd653",
       "categorie": "aires",
       "texte": "Japon",
-      "dernierRevu": "2026-10-24"
+      "dernierRevu": null
     },
     {
       "id": "rev-002251e6-86d9-45a1-a555-517f282f67b2",
       "categorie": "aires",
       "texte": "Russie",
-      "dernierRevu": "2026-10-27"
+      "dernierRevu": null
     },
     {
       "id": "rev-9f55c19d-e92d-41c4-b481-6cc7a3ba21b1",
       "categorie": "aires",
       "texte": "USA",
-      "dernierRevu": "2026-10-26"
+      "dernierRevu": null
     },
     {
       "id": "rev-47359199-bd9f-4b6d-b5f6-880ce22336ca",
       "categorie": "aires",
       "texte": "Amérique latine",
-      "dernierRevu": "2026-10-29"
+      "dernierRevu": null
     },
     {
       "id": "rev-20963372-3e9c-4083-8e65-06c81014e8df",
       "categorie": "aires",
       "texte": "Arctique",
-      "dernierRevu": "2026-10-29"
+      "dernierRevu": null
     },
     {
       "id": "rev-503c07de-3527-484a-a624-11ae187d8a54",
       "categorie": "aires",
       "texte": "Asie et indopacifique",
-      "dernierRevu": "2026-10-25"
+      "dernierRevu": null
     },
     {
       "id": "rev-4ab07a54-4c6b-4c02-8e60-61f2ba19385c",
       "categorie": "aires",
       "texte": "Espace méditerranéen",
-      "dernierRevu": "2026-10-29"
+      "dernierRevu": null
     },
     {
       "id": "rev-b459e691-24c5-4b30-953a-8209bdf52a8f",
       "categorie": "aires",
       "texte": "Europe et UE",
-      "dernierRevu": "2026-11-16"
+      "dernierRevu": null
     },
     {
       "id": "rev-080a1322-0bd2-42b2-bc32-efee9ffde5aa",
@@ -15105,7 +15106,7 @@
       "id": "rev-704ecfa3-bd66-417c-a566-124065f82513",
       "categorie": "aires",
       "texte": "PO et MO",
-      "dernierRevu": "2026-10-21"
+      "dernierRevu": null
     },
     {
       "id": "rev-5d752e8f-78bb-4e8e-b8bd-046d7813c11d",
@@ -15159,7 +15160,7 @@
       "id": "rev-a812b839-a797-4b10-aab2-4476fcb1b8e5",
       "categorie": "tt",
       "texte": "Espaces maritimes",
-      "dernierRevu": "2026-10-25"
+      "dernierRevu": null
     },
     {
       "id": "rev-f6be2750-28a7-4bf5-9f9f-05dd759117fc",
@@ -15207,7 +15208,7 @@
       "id": "rev-7f4a1d2a-75e9-4e99-a7a3-a200a517228d",
       "categorie": "tt",
       "texte": "Matières 1ères et énergies",
-      "dernierRevu": "2026-10-26"
+      "dernierRevu": null
     },
     {
       "id": "rev-fee9a248-b930-4e41-8ab5-df9d2001c0ac",
@@ -15237,7 +15238,7 @@
       "id": "rev-f80bc12e-7e62-4a51-941c-982e303155c7",
       "categorie": "tt",
       "texte": "Puissance",
-      "dernierRevu": "2026-10-21"
+      "dernierRevu": null
     },
     {
       "id": "rev-777d113f-7ad8-4bd1-8ccf-8bd64a8c73a6",
@@ -15267,28 +15268,28 @@
       "id": "rev-a6ae9ae6-bb72-4fea-8135-800e56bfe749",
       "categorie": "edc",
       "texte": "La montée en puissance de la compagnie aérienne Ethiopian Airlines",
-      "dernierRevu": "2026-11-23",
+      "dernierRevu": null,
       "ping": "Afrique"
     },
     {
       "id": "rev-c642369b-625c-4aab-bca1-4a807e2bad2f",
       "categorie": "edc",
       "texte": "Le Maroc : un territoire gagnant en Afrique ?",
-      "dernierRevu": "2026-11-23",
+      "dernierRevu": null,
       "ping": "Afrique"
     },
     {
       "id": "rev-b2d4e127-367d-493a-9244-2f26ae93e6ae",
       "categorie": "edc",
       "texte": "La présence militaire chinoise en Afrique subsaharienne : une projection graduelle au service des intérêts économiques",
-      "dernierRevu": "2026-11-23",
+      "dernierRevu": null,
       "ping": "Afrique"
     },
     {
       "id": "rev-02d5a4cf-35f8-473e-ba0f-b632fb6f846e",
       "categorie": "edc",
       "texte": "RDC : la transition énergétique au prix de la souveraineté",
-      "dernierRevu": "2026-11-23",
+      "dernierRevu": null,
       "ping": "Afrique"
     },
     {
@@ -15330,7 +15331,7 @@
       "id": "rev-b1534ffb-61e7-431e-8a5e-3d16b05f46dc",
       "categorie": "edc",
       "texte": "Taïwan : « État sans reconnaissance », verrou indo-pacifique et nœud techno-mondial",
-      "dernierRevu": "2026-10-24",
+      "dernierRevu": null,
       "ping": "Asie"
     },
     {
@@ -15344,14 +15345,14 @@
       "id": "rev-306e23b2-e6fe-4af6-bc2e-9eb322002fbc",
       "categorie": "edc",
       "texte": "Le yuan : instrument de puissance chinoise, entre affirmation stratégique et verrou politique",
-      "dernierRevu": "2026-10-24",
+      "dernierRevu": null,
       "ping": "Asie"
     },
     {
       "id": "rev-57e992e4-a6b0-4517-87a7-684aa577bf94",
       "categorie": "edc",
       "texte": "Russie : l'Asie orientale au secours du Kremlin",
-      "dernierRevu": "2026-10-24",
+      "dernierRevu": null,
       "ping": "Asie"
     },
     {
@@ -15379,7 +15380,7 @@
       "id": "rev-0db38ae5-a7e0-423d-a079-907c65fb96b0",
       "categorie": "edc",
       "texte": "La remilitarisation du Japon",
-      "dernierRevu": "2026-10-24",
+      "dernierRevu": null,
       "ping": "Asie"
     },
     {
@@ -15477,7 +15478,7 @@
       "id": "rev-a11e3cd1-a644-42ad-a8b0-26cc68556bb5",
       "categorie": "edc",
       "texte": "L'Éthiopie, verrou stratégique et symbole du Sud global",
-      "dernierRevu": "2026-10-23",
+      "dernierRevu": null,
       "ping": "Afrique"
     },
     {
@@ -15491,7 +15492,7 @@
       "id": "rev-cf9b4075-445a-469d-b3a2-8458137278cd",
       "categorie": "schemas",
       "texte": "Tanger Med : métropolisation, littoralisation des espaces productifs et accroissement des flux",
-      "dernierRevu": "2026-10-22",
+      "dernierRevu": null,
       "ping": "Afrique"
     },
     {
@@ -15505,7 +15506,7 @@
       "id": "rev-87f01761-7209-4fda-8c80-8c26f7e4516c",
       "categorie": "schemas",
       "texte": "Le détroit d'Ormuz",
-      "dernierRevu": "2026-01-01",
+      "dernierRevu": null,
       "ping": "PMO"
     },
     {
@@ -15540,7 +15541,7 @@
       "id": "rev-0f1fd903-8394-4d8d-8cec-e72a22e3e3f0",
       "categorie": "schemas",
       "texte": "La mer Baltique, espace marqué par les rivalités",
-      "dernierRevu": "2026-10-26",
+      "dernierRevu": null,
       "ping": "Europe"
     },
     {
@@ -15554,7 +15555,7 @@
       "id": "rev-b204aa30-9230-4cb3-9844-eab8dfd2c690",
       "categorie": "schemas",
       "texte": "La Northern Range : 2e façade maritime mondiale",
-      "dernierRevu": "2026-10-16",
+      "dernierRevu": null,
       "ping": "Europe"
     },
     {
@@ -15568,14 +15569,14 @@
       "id": "rev-c2fff847-5fc4-49a6-a212-ebcd5eaed3a7",
       "categorie": "schemas",
       "texte": "Paris-Saclay : une « Silicon Valley à la française » ?",
-      "dernierRevu": "2026-11-26",
+      "dernierRevu": null,
       "ping": "Europe"
     },
     {
       "id": "rev-54103719-7723-4c30-b9a1-86f954d449bc",
       "categorie": "schemas",
       "texte": "L'Arctique : un nouvel espace de la puissance maritime et énergétique",
-      "dernierRevu": "2026-10-27",
+      "dernierRevu": null,
       "ping": "Arctique"
     },
     {
@@ -15603,7 +15604,7 @@
       "id": "rev-68486ee6-c0cc-4bbf-be29-cab2a1dbf551",
       "categorie": "aires",
       "texte": "Afrique",
-      "dernierRevu": "2026-10-23",
+      "dernierRevu": null,
       "ping": null
     },
     {
@@ -15635,7 +15636,7 @@
       "ping": "Afrique"
     }
   ],
-  "geopolitique_cb_ref": "2026-12-14",
+  "geopolitique_cb_ref": "2027-02-22",
   "notes_bce_reference": [
     {
       "id": "bce-f0a7799b-3230-4e33-8a0d-6232df00ed22",
