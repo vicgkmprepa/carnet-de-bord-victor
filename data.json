@@ -966,6 +966,61 @@
       "note": 9,
       "retour": "",
       "axes_amelioration": ""
+    },
+    {
+      "matiere": "HGG",
+      "date": "2027-01-04",
+      "heure": "12:30",
+      "salle": "A303",
+      "colleur": "Masquelie",
+      "id": "kh-de717389-9db6-4cb0-994f-1964288b1e23",
+      "note": null,
+      "retour": "",
+      "axes_amelioration": ""
+    },
+    {
+      "matiere": "Maths",
+      "date": "2027-01-05",
+      "heure": "17:00",
+      "salle": "D314",
+      "colleur": "Joulak",
+      "id": "kh-aaa3b8f1-362c-4771-93fb-5d6f992ca737",
+      "note": null,
+      "retour": "",
+      "axes_amelioration": ""
+    },
+    {
+      "matiere": "CG",
+      "date": "2027-01-06",
+      "heure": "08:30",
+      "salle": "D220",
+      "colleur": "R. Mercier",
+      "id": "kh-b3061dec-51ba-4890-ba4d-5cd11c43cee3",
+      "note": null,
+      "retour": "",
+      "axes_amelioration": ""
+    },
+    {
+      "matiere": "Espagnol",
+      "date": "2027-01-06",
+      "heure": "15:00",
+      "salle": "D223",
+      "colleur": "Spratbrow",
+      "id": "kh-212f6274-6b01-48f7-a585-676d9b459cd7",
+      "note": null,
+      "retour": "",
+      "axes_amelioration": ""
+    },
+    {
+      "matiere": "Anglais",
+      "date": "2027-01-07",
+      "heure": "11:30",
+      "salle": "D216",
+      "colleur": "Appleton",
+      "id": "kh-57030329-6726-40ee-9377-147d13508631",
+      "note": null,
+      "retour": "",
+      "axes_amelioration": ""
     }
   ],
   "veille_presse": [
