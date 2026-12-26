@@ -14989,6 +14989,32 @@
       "fin": "23:30",
       "matiere": "CG",
       "titre": ""
+    },
+    {
+      "id": "sp-9734289d-44d4-4fa3-a997-07824f1b578a",
+      "date": "2026-12-26",
+      "debut": "08:30",
+      "fin": "10:30",
+      "matiere": "CG",
+      "titre": "Philosophie",
+      "theme": "",
+      "estCours": true,
+      "statut": "planifie",
+      "contenu": "",
+      "devoirIds": []
+    },
+    {
+      "id": "sp-fb13f9f9-7d33-4c2a-b0dc-6dd4c4f05414",
+      "date": "2026-12-27",
+      "debut": "08:30",
+      "fin": "10:30",
+      "matiere": "CG",
+      "titre": "Philosophie",
+      "theme": "",
+      "estCours": true,
+      "statut": "planifie",
+      "contenu": "",
+      "devoirIds": []
     }
   ],
   "geopolitique_revisions": [
