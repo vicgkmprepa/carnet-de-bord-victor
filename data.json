@@ -14868,6 +14868,17 @@
       "matiere": "Maths",
       "titre": "Fiche : Convergence en loi",
       "contenu": ""
+    },
+    {
+      "id": "sp-36f3daa0-daea-40de-b936-3755bb9946ab",
+      "date": "2026-12-26",
+      "debut": "22:00",
+      "fin": "22:30",
+      "matiere": "Espagnol",
+      "titre": "",
+      "theme": "",
+      "statut": "planifie",
+      "estCours": false
     }
   ],
   "geopolitique_revisions": [
