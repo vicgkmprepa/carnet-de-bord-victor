@@ -14807,7 +14807,7 @@
       "matiere": "Maths",
       "titre": "Fiche : Convergence en loi",
       "theme": "Probabilités",
-      "estCours": false,
+      "estCours": true,
       "statut": "planifie",
       "contenu": "",
       "devoirIds": []
@@ -14820,7 +14820,7 @@
       "matiere": "Maths",
       "titre": "Fiche : Convergence en loi",
       "theme": "Probabilités",
-      "estCours": false,
+      "estCours": true,
       "statut": "planifie",
       "contenu": "",
       "devoirIds": []
