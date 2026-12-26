@@ -501,7 +501,8 @@
       "matiere": "Général",
       "titre": "Vérifier que toutes les copies de CB ont été reprises",
       "deadline": null,
-      "statut": "à faire"
+      "statut": "fait",
+      "faitLe": "2026-12-26"
     },
     {
       "devoir": true,
