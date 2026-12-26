@@ -1717,6 +1717,12 @@
           "date": "2026-12-26",
           "type": "Plan",
           "note": ""
+        },
+        {
+          "id": "rev-725d8ed9-821d-4458-b20f-216e5fedc646",
+          "date": "2026-12-26",
+          "type": "Rédaction complète",
+          "note": ""
         }
       ]
     }
