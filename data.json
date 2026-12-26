@@ -14948,6 +14948,17 @@
       "fin": "19:30",
       "matiere": "Espagnol",
       "titre": ""
+    },
+    {
+      "id": "sp-ae577207-2d81-4590-9f32-c16ce7ad25fd",
+      "date": "2026-12-26",
+      "debut": "22:30",
+      "fin": "23:30",
+      "matiere": "CG",
+      "titre": "",
+      "theme": "",
+      "statut": "planifie",
+      "estCours": false
     }
   ],
   "geopolitique_revisions": [
