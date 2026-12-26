@@ -14732,7 +14732,7 @@
       "devoirIds": [],
       "id": "sp-34293373-99e9-4dca-9c0d-f07802b498a7",
       "date": "2026-12-26",
-      "debut": "14:15",
+      "debut": "14:45",
       "fin": "17:15",
       "matiere": "Maths",
       "titre": ""
@@ -14774,56 +14774,56 @@
       "titre": ""
     },
     {
+      "statut": "planifie",
+      "theme": "",
+      "estCours": true,
+      "devoirIds": [],
       "id": "sp-9734289d-44d4-4fa3-a997-07824f1b578a",
       "date": "2026-12-26",
       "debut": "08:30",
       "fin": "10:30",
       "matiere": "CG",
       "titre": "Philosophie",
-      "theme": "",
-      "estCours": true,
-      "statut": "planifie",
-      "contenu": "",
-      "devoirIds": []
+      "contenu": ""
     },
     {
+      "statut": "planifie",
+      "theme": "",
+      "estCours": true,
+      "devoirIds": [],
       "id": "sp-fb13f9f9-7d33-4c2a-b0dc-6dd4c4f05414",
       "date": "2026-12-27",
       "debut": "08:30",
       "fin": "10:30",
       "matiere": "CG",
       "titre": "Philosophie",
-      "theme": "",
-      "estCours": true,
-      "statut": "planifie",
-      "contenu": "",
-      "devoirIds": []
+      "contenu": ""
     },
     {
+      "statut": "planifie",
+      "theme": "Probabilités",
+      "estCours": true,
+      "devoirIds": [],
       "id": "sp-a1aa5ba6-b522-49e1-98ec-dba64995c0fe",
       "date": "2027-01-06",
       "debut": "18:00",
       "fin": "19:15",
       "matiere": "Maths",
       "titre": "Fiche : Convergence en loi",
-      "theme": "Probabilités",
-      "estCours": true,
-      "statut": "planifie",
-      "contenu": "",
-      "devoirIds": []
+      "contenu": ""
     },
     {
+      "statut": "planifie",
+      "theme": "Probabilités",
+      "estCours": true,
+      "devoirIds": [],
       "id": "sp-2f1c3469-9cbf-44fa-aaa6-e4edf473ba98",
       "date": "2027-01-08",
       "debut": "17:30",
       "fin": "18:45",
       "matiere": "Maths",
       "titre": "Fiche : Convergence en loi",
-      "theme": "Probabilités",
-      "estCours": true,
-      "statut": "planifie",
-      "contenu": "",
-      "devoirIds": []
+      "contenu": ""
     }
   ],
   "geopolitique_revisions": [
