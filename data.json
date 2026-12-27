@@ -14919,6 +14919,17 @@
       "theme": "",
       "statut": "planifie",
       "estCours": false
+    },
+    {
+      "id": "sp-e822c228-daf5-406a-80a1-8856d59503b9",
+      "date": "2026-12-27",
+      "debut": "17:15",
+      "fin": "19:30",
+      "matiere": "Maths",
+      "titre": "",
+      "theme": "",
+      "statut": "planifie",
+      "estCours": false
     }
   ],
   "geopolitique_revisions": [
