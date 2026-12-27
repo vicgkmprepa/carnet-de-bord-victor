@@ -1718,8 +1718,20 @@
       "remarque": ""
     },
     {
+      "statut": "a_faire",
+      "correction": "",
+      "typeCorrection": "",
+      "note": null,
+      "revisions": [],
       "id": "suj-8aad107d-3730-4398-a954-a66f84aa3596",
       "sujet": "La valeur de l’homme",
+      "date": "2026-12-27",
+      "theme": "",
+      "remarque": ""
+    },
+    {
+      "id": "suj-d594b7bc-4b4c-4b02-9b84-482eb836b09c",
+      "sujet": "L’homme et la nature",
       "date": "2026-12-27",
       "theme": "",
       "remarque": "",
