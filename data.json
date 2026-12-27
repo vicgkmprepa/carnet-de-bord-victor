@@ -496,15 +496,6 @@
       "statut": "à faire"
     },
     {
-      "devoir": false,
-      "id": "t-fc10dafc-0089-445a-a67d-ca718f30bcbd",
-      "matiere": "Général",
-      "titre": "Vérifier que toutes les copies de CB ont été reprises",
-      "deadline": null,
-      "statut": "fait",
-      "faitLe": "2026-12-26"
-    },
-    {
       "devoir": true,
       "id": "t-6b852b28-255e-4c5e-b8de-186a9df48234",
       "matiere": "HGG",
@@ -1665,11 +1656,6 @@
       "remarque": ""
     },
     {
-      "id": "suj-ce83d823-0a53-4600-95b8-68889c45afc0",
-      "sujet": "Renoncer à l'humanité",
-      "date": "2026-12-26",
-      "theme": "",
-      "remarque": "",
       "statut": "vu_cb",
       "correction": "",
       "typeCorrection": "",
@@ -1693,14 +1679,14 @@
           "type": "Introduction",
           "note": ""
         }
-      ]
-    },
-    {
-      "id": "suj-9c84a814-066b-401c-babe-8825737882cc",
-      "sujet": "« Ne soyons plus anglais, ni français, ni allemands. Soyons européens. Ne soyons plus européens, soyons hommes. Soyons l’humanité. » Victor Hugo, Choses vues (posthume, 1887)",
+      ],
+      "id": "suj-ce83d823-0a53-4600-95b8-68889c45afc0",
+      "sujet": "Renoncer à l'humanité",
       "date": "2026-12-26",
       "theme": "",
-      "remarque": "",
+      "remarque": ""
+    },
+    {
       "statut": "vu_cb",
       "correction": "",
       "typeCorrection": "",
@@ -1724,7 +1710,12 @@
           "type": "Rédaction complète",
           "note": ""
         }
-      ]
+      ],
+      "id": "suj-9c84a814-066b-401c-babe-8825737882cc",
+      "sujet": "« Ne soyons plus anglais, ni français, ni allemands. Soyons européens. Ne soyons plus européens, soyons hommes. Soyons l’humanité. » Victor Hugo, Choses vues (posthume, 1887)",
+      "date": "2026-12-26",
+      "theme": "",
+      "remarque": ""
     }
   ],
   "epreuves_cb": [
@@ -14871,15 +14862,16 @@
       "contenu": ""
     },
     {
+      "statut": "planifie",
+      "theme": "",
+      "estCours": false,
+      "devoirIds": [],
       "id": "sp-36f3daa0-daea-40de-b936-3755bb9946ab",
       "date": "2026-12-26",
       "debut": "22:00",
       "fin": "22:30",
       "matiere": "Espagnol",
-      "titre": "",
-      "theme": "",
-      "statut": "planifie",
-      "estCours": false
+      "titre": ""
     }
   ],
   "geopolitique_revisions": [
