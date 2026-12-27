@@ -604,6 +604,41 @@
       "debut": "18:00",
       "fin": "18:45",
       "titre": "Apéro des 100 premiers"
+    },
+    {
+      "date": "2027-01-04",
+      "debut": "09:30",
+      "fin": "10:00",
+      "titre": "Colle Baptiste · Culture gé. (prépa 30 min)",
+      "id": "evt-49b2ce97-e469-4a86-a7da-b8f49d6029c8"
+    },
+    {
+      "date": "2027-01-05",
+      "debut": "07:40",
+      "fin": "08:00",
+      "titre": "Colle Baptiste · Allemand (prépa 20 min)",
+      "id": "evt-d584160d-f47f-4715-bd8c-0cddd5bc98f3"
+    },
+    {
+      "date": "2027-01-06",
+      "debut": "07:45",
+      "fin": "08:15",
+      "titre": "Colle Baptiste · HGG (prépa 30 min)",
+      "id": "evt-238006ed-bef4-41e7-a4c4-14ab05798ee2"
+    },
+    {
+      "date": "2027-01-06",
+      "debut": "11:40",
+      "fin": "12:00",
+      "titre": "Colle Baptiste · Anglais (prépa 20 min)",
+      "id": "evt-b2c655d2-6274-4db3-8273-bce47e0fca82"
+    },
+    {
+      "date": "2027-01-07",
+      "debut": "12:00",
+      "fin": "12:15",
+      "titre": "Colle Baptiste · Maths (sans prépa)",
+      "id": "evt-b8d513a4-6de4-4ea4-9eaf-a2ce6391c3e3"
     }
   ],
   "colles": [
