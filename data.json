@@ -14945,37 +14945,40 @@
       "titre": ""
     },
     {
+      "statut": "planifie",
+      "theme": "",
+      "estCours": false,
+      "devoirIds": [],
       "id": "sp-2c3084b1-2d31-4091-9fa4-ce195b73cf9f",
       "date": "2026-12-27",
       "debut": "14:30",
       "fin": "16:45",
       "matiere": "Anglais",
-      "titre": "",
-      "theme": "",
-      "statut": "planifie",
-      "estCours": false
+      "titre": ""
     },
     {
+      "statut": "planifie",
+      "theme": "",
+      "estCours": false,
+      "devoirIds": [],
       "id": "sp-e822c228-daf5-406a-80a1-8856d59503b9",
       "date": "2026-12-27",
-      "debut": "17:15",
+      "debut": "17:45",
       "fin": "19:30",
       "matiere": "Maths",
-      "titre": "",
-      "theme": "",
-      "statut": "planifie",
-      "estCours": false
+      "titre": ""
     },
     {
+      "statut": "realise",
+      "theme": "",
+      "estCours": false,
+      "devoirIds": [],
       "id": "sp-762d1cce-efdd-49f7-873e-531f6603dd6f",
       "date": "2026-12-27",
       "debut": "12:00",
       "fin": "12:45",
       "matiere": "Anglais",
       "titre": "",
-      "theme": "",
-      "statut": "realise",
-      "estCours": false,
       "contenu": ""
     }
   ],
