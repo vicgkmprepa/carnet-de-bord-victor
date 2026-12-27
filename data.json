@@ -1730,28 +1730,28 @@
       "remarque": ""
     },
     {
+      "statut": "a_faire",
+      "correction": "",
+      "typeCorrection": "",
+      "note": null,
+      "revisions": [],
       "id": "suj-d594b7bc-4b4c-4b02-9b84-482eb836b09c",
       "sujet": "L’homme et la nature",
       "date": "2026-12-27",
       "theme": "",
-      "remarque": "",
+      "remarque": ""
+    },
+    {
       "statut": "a_faire",
       "correction": "",
       "typeCorrection": "",
       "note": null,
-      "revisions": []
-    },
-    {
+      "revisions": [],
       "id": "suj-d96658b7-0051-4b76-80ae-f5d49adebc16",
       "sujet": "L’homme et la machine",
       "date": "2026-12-27",
       "theme": "",
-      "remarque": "",
-      "statut": "a_faire",
-      "correction": "",
-      "typeCorrection": "",
-      "note": null,
-      "revisions": []
+      "remarque": ""
     }
   ],
   "epreuves_cb": [
@@ -14908,6 +14908,17 @@
       "fin": "22:30",
       "matiere": "Espagnol",
       "titre": ""
+    },
+    {
+      "id": "sp-2c3084b1-2d31-4091-9fa4-ce195b73cf9f",
+      "date": "2026-12-27",
+      "debut": "14:30",
+      "fin": "19:30",
+      "matiere": "Maths",
+      "titre": "",
+      "theme": "",
+      "statut": "planifie",
+      "estCours": false
     }
   ],
   "geopolitique_revisions": [
