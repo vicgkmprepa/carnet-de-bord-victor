@@ -14930,6 +14930,17 @@
       "theme": "",
       "statut": "planifie",
       "estCours": false
+    },
+    {
+      "id": "sp-762d1cce-efdd-49f7-873e-531f6603dd6f",
+      "date": "2026-12-27",
+      "debut": "12:00",
+      "fin": "12:45",
+      "matiere": "Anglais",
+      "titre": "",
+      "theme": "",
+      "statut": "planifie",
+      "estCours": false
     }
   ],
   "geopolitique_revisions": [
