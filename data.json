@@ -14981,6 +14981,17 @@
       "matiere": "Anglais",
       "titre": "",
       "contenu": ""
+    },
+    {
+      "id": "sp-5be8c073-8c0b-40f3-a46e-9605272dfc34",
+      "date": "2026-12-28",
+      "debut": "11:20",
+      "fin": "12:45",
+      "matiere": "Anglais",
+      "titre": "",
+      "theme": "",
+      "statut": "planifie",
+      "estCours": false
     }
   ],
   "geopolitique_revisions": [
