@@ -13,6 +13,7 @@
           "nom": "Maths I",
           "note_objectif": 18,
           "note_obtenue": 14.6,
+          "classement_matiere": 12,
           "commentaire": "",
           "causes_erreur": []
         },
@@ -20,6 +21,7 @@
           "nom": "Maths II",
           "note_objectif": null,
           "note_obtenue": 14.6,
+          "classement_matiere": 12,
           "commentaire": "",
           "causes_erreur": []
         },
@@ -27,6 +29,7 @@
           "nom": "HGG",
           "note_objectif": 14,
           "note_obtenue": 9,
+          "classement_matiere": 23,
           "commentaire": "",
           "causes_erreur": []
         },
@@ -34,6 +37,7 @@
           "nom": "Anglais",
           "note_objectif": 12.5,
           "note_obtenue": 10.4,
+          "classement_matiere": 11,
           "commentaire": "",
           "causes_erreur": []
         },
@@ -41,6 +45,7 @@
           "nom": "Espagnol",
           "note_objectif": 12,
           "note_obtenue": 7.7,
+          "classement_matiere": 25,
           "commentaire": "",
           "causes_erreur": []
         },
@@ -48,6 +53,7 @@
           "nom": "CG",
           "note_objectif": 14,
           "note_obtenue": 14,
+          "classement_matiere": 1,
           "commentaire": "Sujet : L'humanité a-t-elle conscience d'elle même ? // Attention, l'humanité n'ait pas assez distinguée de l'homme (comme individu) et certains passages [lui] semblent contestables.",
           "causes_erreur": []
         },
@@ -55,6 +61,7 @@
           "nom": "Synthèse",
           "note_objectif": 13,
           "note_obtenue": 9,
+          "classement_matiere": 15,
           "commentaire": "",
           "causes_erreur": []
         }
