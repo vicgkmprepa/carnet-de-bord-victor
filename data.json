@@ -221,7 +221,7 @@
           "nom": "Maths I",
           "note_objectif": null,
           "note_obtenue": null,
-          "classement_matiere": null,
+          "classement_matiere": 3,
           "commentaire": "",
           "causes_erreur": []
         },

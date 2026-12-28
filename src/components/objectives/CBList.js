@@ -12,6 +12,10 @@ function percentile(rank, effectif) {
   return (rank / effectif) * 100;
 }
 
+// Taille du groupe de colles (classe KE6) pour le classement par matière —
+// différente de l'effectif section/promo (concours blanc, cohorte entière).
+const EFFECTIF_CLASSEMENT_MATIERE = 34;
+
 function deltaClass(delta) {
   if (delta === null) return "text-slate-300";
   return delta > 0 ? "text-emerald-600" : delta < 0 ? "text-red-600" : "text-slate-400";
@@ -156,9 +160,10 @@ function CBCard({ cb, previousCb, ecoles, onEdit, onDelete }) {
                       : html`${formatDelta(evolution)} <span class="text-slate-400 font-normal">vs ${previousCb.nom}</span>`}
                   </td>
                   <td class="py-1.5 text-slate-600">
-                    ${m.classement_matiere ?? "—"}${m.classement_matiere != null && cb.effectif_promo
-                      ? html`<span class="text-slate-400 font-normal"> / ${cb.effectif_promo}</span>`
-                      : ""}
+                    ${m.classement_matiere ?? "—"}${m.classement_matiere != null &&
+                    html`<span class="text-slate-400 font-normal">
+                      / ${EFFECTIF_CLASSEMENT_MATIERE} (${percentile(m.classement_matiere, EFFECTIF_CLASSEMENT_MATIERE).toFixed(1)}%)
+                    </span>`}
                   </td>
                 </tr>
                 ${m.causes_erreur &&
