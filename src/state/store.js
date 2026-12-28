@@ -286,7 +286,14 @@ export function DataProvider({ children }) {
 
   // ---- Concours blancs ----
   const emptyCbMatieres = () =>
-    CB_MATIERES.map((nom) => ({ nom, note_objectif: null, note_obtenue: null, commentaire: "", causes_erreur: [] }));
+    CB_MATIERES.map((nom) => ({
+      nom,
+      note_objectif: null,
+      note_obtenue: null,
+      classement_matiere: null,
+      commentaire: "",
+      causes_erreur: [],
+    }));
 
   const addCB = (cb) => {
     const id = makeId("cb");

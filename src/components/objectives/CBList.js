@@ -110,7 +110,7 @@ function CBCard({ cb, previousCb, ecoles, onEdit, onDelete }) {
       </div>
 
       <div class="overflow-x-auto">
-        <table class="w-full text-sm min-w-[560px]">
+        <table class="w-full text-sm min-w-[640px]">
           <thead>
             <tr class="text-left text-slate-500">
               <th class="py-1.5 font-medium">Matière</th>
@@ -118,6 +118,7 @@ function CBCard({ cb, previousCb, ecoles, onEdit, onDelete }) {
               <th class="py-1.5 font-medium">Obtenue</th>
               <th class="py-1.5 font-medium">Écart</th>
               <th class="py-1.5 font-medium">Évolution</th>
+              <th class="py-1.5 font-medium">Classement</th>
             </tr>
           </thead>
           <tbody>
@@ -154,12 +155,17 @@ function CBCard({ cb, previousCb, ecoles, onEdit, onDelete }) {
                       ? "—"
                       : html`${formatDelta(evolution)} <span class="text-slate-400 font-normal">vs ${previousCb.nom}</span>`}
                   </td>
+                  <td class="py-1.5 text-slate-600">
+                    ${m.classement_matiere ?? "—"}${m.classement_matiere != null && cb.effectif_promo
+                      ? html`<span class="text-slate-400 font-normal"> / ${cb.effectif_promo}</span>`
+                      : ""}
+                  </td>
                 </tr>
                 ${m.causes_erreur &&
                 m.causes_erreur.length > 0 &&
                 html`
                   <tr key=${m.nom + "-causes"}>
-                    <td colspan="5" class="pb-1.5">
+                    <td colspan="6" class="pb-1.5">
                       <div class="flex flex-wrap gap-1">
                         ${m.causes_erreur.map(
                           (c) => html`<span class="text-xs px-2 py-0.5 rounded-full bg-slate-100 text-slate-600">${c}</span>`

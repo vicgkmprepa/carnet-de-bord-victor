@@ -214,6 +214,7 @@
           "nom": "Maths I",
           "note_objectif": null,
           "note_obtenue": null,
+          "classement_matiere": 3,
           "commentaire": "",
           "causes_erreur": []
         },
@@ -221,6 +222,7 @@
           "nom": "Maths II",
           "note_objectif": null,
           "note_obtenue": null,
+          "classement_matiere": null,
           "commentaire": "",
           "causes_erreur": []
         },
@@ -228,6 +230,7 @@
           "nom": "HGG",
           "note_objectif": null,
           "note_obtenue": null,
+          "classement_matiere": null,
           "commentaire": "",
           "causes_erreur": []
         },
@@ -235,6 +238,7 @@
           "nom": "Anglais",
           "note_objectif": null,
           "note_obtenue": null,
+          "classement_matiere": null,
           "commentaire": "",
           "causes_erreur": []
         },
@@ -242,6 +246,7 @@
           "nom": "Espagnol",
           "note_objectif": null,
           "note_obtenue": null,
+          "classement_matiere": null,
           "commentaire": "",
           "causes_erreur": []
         },
@@ -249,6 +254,7 @@
           "nom": "CG",
           "note_objectif": null,
           "note_obtenue": null,
+          "classement_matiere": null,
           "commentaire": "",
           "causes_erreur": []
         },
@@ -256,6 +262,7 @@
           "nom": "Synthèse",
           "note_objectif": null,
           "note_obtenue": null,
+          "classement_matiere": null,
           "commentaire": "",
           "causes_erreur": []
         }
@@ -14983,37 +14990,40 @@
       "contenu": ""
     },
     {
+      "statut": "planifie",
+      "theme": "",
+      "estCours": false,
+      "devoirIds": [],
       "id": "sp-5be8c073-8c0b-40f3-a46e-9605272dfc34",
       "date": "2026-12-28",
       "debut": "11:20",
       "fin": "12:45",
       "matiere": "Anglais",
-      "titre": "",
-      "theme": "",
-      "statut": "planifie",
-      "estCours": false
+      "titre": ""
     },
     {
+      "statut": "planifie",
+      "theme": "",
+      "estCours": false,
+      "devoirIds": [],
       "id": "sp-84e7a7a6-b1ef-4aff-aa27-49dd790a63ac",
       "date": "2026-12-28",
       "debut": "14:55",
       "fin": "16:45",
       "matiere": "Anglais",
-      "titre": "",
-      "theme": "",
-      "statut": "planifie",
-      "estCours": false
+      "titre": ""
     },
     {
+      "statut": "planifie",
+      "theme": "",
+      "estCours": false,
+      "devoirIds": [],
       "id": "sp-cbd2ecd1-0341-4d2a-b82b-76b710065210",
       "date": "2026-12-28",
       "debut": "17:30",
       "fin": "18:45",
       "matiere": "Maths",
-      "titre": "",
-      "theme": "",
-      "statut": "planifie",
-      "estCours": false
+      "titre": ""
     }
   ],
   "geopolitique_revisions": [

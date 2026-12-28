@@ -3,7 +3,14 @@ import { html } from "../../lib/htm.js";
 import { CB_MATIERES, CAUSES_ERREUR } from "../../lib/subjectMapping.js";
 
 function emptyMatieres() {
-  return CB_MATIERES.map((nom) => ({ nom, note_objectif: "", note_obtenue: "", commentaire: "", causes_erreur: [] }));
+  return CB_MATIERES.map((nom) => ({
+    nom,
+    note_objectif: "",
+    note_obtenue: "",
+    classement_matiere: "",
+    commentaire: "",
+    causes_erreur: [],
+  }));
 }
 
 function toDraft(cb) {
@@ -26,6 +33,10 @@ function toDraft(cb) {
         existing && existing.note_objectif !== null && existing.note_objectif !== undefined ? existing.note_objectif : "",
       note_obtenue:
         existing && existing.note_obtenue !== null && existing.note_obtenue !== undefined ? existing.note_obtenue : "",
+      classement_matiere:
+        existing && existing.classement_matiere !== null && existing.classement_matiere !== undefined
+          ? existing.classement_matiere
+          : "",
       commentaire: (existing && existing.commentaire) || "",
       causes_erreur: (existing && existing.causes_erreur) || [],
     };
@@ -38,6 +49,7 @@ function toDraft(cb) {
       nom: m.nom,
       note_objectif: m.note_objectif ?? "",
       note_obtenue: m.note_obtenue ?? "",
+      classement_matiere: m.classement_matiere ?? "",
       commentaire: m.commentaire || "",
       causes_erreur: m.causes_erreur || [],
     }));
@@ -90,6 +102,7 @@ export function CBForm({ initialCB, onSubmit, onCancel }) {
         nom: m.nom,
         note_objectif: toNumberOrNull(m.note_objectif),
         note_obtenue: toNumberOrNull(m.note_obtenue),
+        classement_matiere: toNumberOrNull(m.classement_matiere),
         commentaire: m.commentaire || "",
         causes_erreur: m.causes_erreur,
       })),
@@ -126,12 +139,13 @@ export function CBForm({ initialCB, onSubmit, onCancel }) {
       </div>
 
       <div class="overflow-x-auto -mx-1">
-        <table class="w-full text-sm min-w-[560px]">
+        <table class="w-full text-sm min-w-[640px]">
           <thead>
             <tr class="text-left text-slate-500">
               <th class="px-1 py-1.5 font-medium">Matière</th>
               <th class="px-1 py-1.5 font-medium w-24">Objectif</th>
               <th class="px-1 py-1.5 font-medium w-24">Obtenue</th>
+              <th class="px-1 py-1.5 font-medium w-24">Classement</th>
               <th class="px-1 py-1.5 font-medium">Commentaire</th>
             </tr>
           </thead>
@@ -164,6 +178,16 @@ export function CBForm({ initialCB, onSubmit, onCancel }) {
                   </td>
                   <td class="px-1 py-1.5">
                     <input
+                      type="number"
+                      min="1"
+                      class="w-20 border border-slate-300 rounded-md px-2 py-1"
+                      value=${m.classement_matiere}
+                      onInput=${(e) => setMatiereField(m.nom, "classement_matiere", e.target.value)}
+                      placeholder="Rang"
+                    />
+                  </td>
+                  <td class="px-1 py-1.5">
+                    <input
                       class="w-full border border-slate-300 rounded-md px-2 py-1"
                       value=${m.commentaire}
                       onInput=${(e) => setMatiereField(m.nom, "commentaire", e.target.value)}
@@ -172,7 +196,7 @@ export function CBForm({ initialCB, onSubmit, onCancel }) {
                   </td>
                 </tr>
                 <tr key=${m.nom + "-causes"} class="border-t border-dashed border-slate-100">
-                  <td colspan="4" class="px-1 py-1.5">
+                  <td colspan="5" class="px-1 py-1.5">
                     <div class="flex flex-wrap gap-1.5">
                       ${CAUSES_ERREUR.map((cause) => {
                         const active = m.causes_erreur.includes(cause);
