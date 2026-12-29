@@ -15062,6 +15062,17 @@
       "fin": "18:45",
       "matiere": "Maths",
       "titre": ""
+    },
+    {
+      "id": "sp-7902ba7b-7780-4207-9811-7611685a87fa",
+      "date": "2026-12-29",
+      "debut": "11:35",
+      "fin": "12:45",
+      "matiere": "Anglais",
+      "titre": "",
+      "theme": "",
+      "statut": "planifie",
+      "estCours": false
     }
   ],
   "geopolitique_revisions": [
