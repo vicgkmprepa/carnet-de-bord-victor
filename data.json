@@ -1810,8 +1810,20 @@
       "remarque": ""
     },
     {
+      "statut": "a_faire",
+      "correction": "",
+      "typeCorrection": "",
+      "note": null,
+      "revisions": [],
       "id": "suj-e27c445e-531c-4137-816e-59acc7333c25",
       "sujet": "Parler au nom de l'humanité",
+      "date": "2026-12-29",
+      "theme": "",
+      "remarque": ""
+    },
+    {
+      "id": "suj-b0eaf2c2-bcab-4ed3-9d90-da7e11fbd1e1",
+      "sujet": "La mesure de l'humanité",
       "date": "2026-12-29",
       "theme": "",
       "remarque": "",
