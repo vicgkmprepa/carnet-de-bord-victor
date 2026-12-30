@@ -15640,6 +15640,17 @@
       "matiere": "Général",
       "titre": "",
       "contenu": ""
+    },
+    {
+      "id": "sp-f942e2ef-c260-4b13-bc86-35598430ad42",
+      "date": "2026-12-30",
+      "debut": "20:00",
+      "fin": "21:00",
+      "matiere": "Maths",
+      "titre": "",
+      "theme": "",
+      "statut": "planifie",
+      "estCours": false
     }
   ],
   "geopolitique_revisions": [
