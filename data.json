@@ -1822,16 +1822,16 @@
       "remarque": ""
     },
     {
-      "id": "suj-b0eaf2c2-bcab-4ed3-9d90-da7e11fbd1e1",
-      "sujet": "La mesure de l'humanité",
-      "date": "2026-12-29",
-      "theme": "",
-      "remarque": "",
       "statut": "a_faire",
       "correction": "",
       "typeCorrection": "",
       "note": null,
-      "revisions": []
+      "revisions": [],
+      "id": "suj-b0eaf2c2-bcab-4ed3-9d90-da7e11fbd1e1",
+      "sujet": "La mesure de l'humanité",
+      "date": "2026-12-29",
+      "theme": "",
+      "remarque": ""
     }
   ],
   "epreuves_cb": [
@@ -15064,22 +15064,35 @@
       "titre": ""
     },
     {
+      "statut": "planifie",
+      "theme": "",
+      "estCours": false,
+      "devoirIds": [],
       "id": "sp-7902ba7b-7780-4207-9811-7611685a87fa",
       "date": "2026-12-29",
       "debut": "11:35",
       "fin": "12:45",
       "matiere": "Anglais",
-      "titre": "",
-      "theme": "",
-      "statut": "planifie",
-      "estCours": false
+      "titre": ""
     },
     {
+      "statut": "planifie",
+      "theme": "",
+      "estCours": false,
+      "devoirIds": [],
       "id": "sp-bdbfe4a0-e0b7-4a7c-b1ea-269d8b395759",
       "date": "2026-12-29",
       "debut": "14:30",
       "fin": "16:15",
       "matiere": "Anglais",
+      "titre": ""
+    },
+    {
+      "id": "sp-7e7077f3-d98d-42af-8989-fa27d77e62c6",
+      "date": "2026-12-31",
+      "debut": "08:00",
+      "fin": "10:30",
+      "matiere": "Général",
       "titre": "",
       "theme": "",
       "statut": "planifie",
