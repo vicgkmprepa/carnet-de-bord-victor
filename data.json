@@ -15108,6 +15108,17 @@
       "theme": "",
       "statut": "planifie",
       "estCours": false
+    },
+    {
+      "id": "sp-70a48eda-d2ef-403e-bd22-2e7fc087f03e",
+      "date": "2027-01-01",
+      "debut": "14:00",
+      "fin": "16:00",
+      "matiere": "Général",
+      "titre": "",
+      "theme": "",
+      "statut": "planifie",
+      "estCours": false
     }
   ],
   "geopolitique_revisions": [
