@@ -15097,6 +15097,17 @@
       "theme": "",
       "statut": "planifie",
       "estCours": false
+    },
+    {
+      "id": "sp-31b45983-1440-4c4a-9f35-d9f6b24e546b",
+      "date": "2026-12-31",
+      "debut": "10:45",
+      "fin": "13:00",
+      "matiere": "Général",
+      "titre": "",
+      "theme": "",
+      "statut": "planifie",
+      "estCours": false
     }
   ],
   "geopolitique_revisions": [
