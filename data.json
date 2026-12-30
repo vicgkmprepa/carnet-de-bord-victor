@@ -542,14 +542,6 @@
       "deadline": "2026-12-03",
       "statut": "fait",
       "faitLe": "2026-12-08"
-    },
-    {
-      "id": "t-f17bc466-27cc-4ce5-bd02-ff4148a3160d",
-      "matiere": "Général",
-      "titre": "•⁠  ⁠poly stage edhec em: sujets 3, 4, 7, 8, 14 •⁠  ⁠⁠poly stage hec essec: sujets 2, 4,6,7",
-      "deadline": null,
-      "statut": "à faire",
-      "devoir": false
     }
   ],
   "emploi_du_temps": {
