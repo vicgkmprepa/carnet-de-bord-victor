@@ -15101,7 +15101,7 @@
       "contenu": "•⁠  ⁠poly stage edhec em: sujet 4\n\n"
     },
     {
-      "statut": "planifie",
+      "statut": "realise",
       "theme": "",
       "estCours": false,
       "devoirIds": [],
@@ -15110,7 +15110,8 @@
       "debut": "10:45",
       "fin": "12:36",
       "matiere": "Anglais",
-      "titre": ""
+      "titre": "",
+      "contenu": ""
     },
     {
       "statut": "planifie",
