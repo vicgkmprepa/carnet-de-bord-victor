@@ -542,6 +542,14 @@
       "deadline": "2026-12-03",
       "statut": "fait",
       "faitLe": "2026-12-08"
+    },
+    {
+      "id": "t-01184c3e-a109-45d6-bb5e-362efeebba40",
+      "matiere": "HGG",
+      "titre": "Demander à LB le Ramses 2026",
+      "deadline": null,
+      "statut": "à faire",
+      "devoir": true
     }
   ],
   "emploi_du_temps": {
