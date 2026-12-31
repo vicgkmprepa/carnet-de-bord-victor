@@ -15096,8 +15096,8 @@
       "titre": ""
     },
     {
-      "statut": "planifie",
-      "theme": "",
+      "statut": "realise",
+      "theme": "Algèbre",
       "estCours": false,
       "devoirIds": [],
       "id": "sp-7e7077f3-d98d-42af-8989-fa27d77e62c6",
