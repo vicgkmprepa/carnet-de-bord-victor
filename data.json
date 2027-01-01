@@ -15886,6 +15886,17 @@
       "matiere": "Espagnol",
       "titre": "",
       "contenu": ""
+    },
+    {
+      "id": "sp-7a321d52-2be8-4587-8235-5d72cf580715",
+      "date": "2027-01-01",
+      "debut": "18:00",
+      "fin": "19:00",
+      "matiere": "Général",
+      "titre": "VLOG",
+      "theme": "",
+      "statut": "planifie",
+      "estCours": false
     }
   ],
   "geopolitique_revisions": [
