@@ -15186,8 +15186,8 @@
       "titre": ""
     },
     {
-      "statut": "planifie",
-      "theme": "",
+      "statut": "realise",
+      "theme": "Analyse",
       "estCours": false,
       "devoirIds": [],
       "id": "sp-dc24f7b7-76c6-4c55-992c-678f8413e290",
@@ -15196,7 +15196,7 @@
       "fin": "10:30",
       "matiere": "Maths",
       "titre": "",
-      "contenu": "•⁠  ⁠poly stage edhec em: sujets 7, 8, 14\n•⁠  ⁠⁠poly stage hec essec: sujets 2, 4,6,7"
+      "contenu": "•⁠  ⁠poly stage edhec em: sujets 7"
     },
     {
       "statut": "planifie",
