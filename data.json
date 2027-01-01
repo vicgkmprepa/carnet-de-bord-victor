@@ -544,12 +544,12 @@
       "faitLe": "2026-12-08"
     },
     {
+      "devoir": true,
       "id": "t-01184c3e-a109-45d6-bb5e-362efeebba40",
       "matiere": "HGG",
       "titre": "Demander à LB le Ramses 2026",
       "deadline": null,
-      "statut": "à faire",
-      "devoir": true
+      "statut": "à faire"
     }
   ],
   "emploi_du_temps": {
@@ -15232,7 +15232,7 @@
       "id": "sp-e1559fb1-0d92-49db-8f93-9704ea7eb21e",
       "date": "2027-01-01",
       "debut": "17:00",
-      "fin": "19:00",
+      "fin": "18:00",
       "matiere": "Anglais",
       "titre": "",
       "contenu": ""
