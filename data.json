@@ -15277,8 +15277,8 @@
       "contenu": ""
     },
     {
-      "statut": "planifie",
-      "theme": "",
+      "statut": "realise",
+      "theme": "Analyse",
       "estCours": false,
       "devoirIds": [],
       "id": "sp-0d9be750-761c-4582-ace4-839801ac1ce6",
