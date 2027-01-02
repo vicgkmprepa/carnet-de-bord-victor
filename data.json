@@ -15378,7 +15378,7 @@
       "fin": "10:30",
       "matiere": "Maths",
       "titre": "",
-      "contenu": ""
+      "contenu": "•⁠  ⁠poly stage edhec em: sujets 14\n•⁠  ⁠⁠poly stage hec essec: sujets 2, 4,6,7"
     },
     {
       "statut": "planifie",
@@ -15888,15 +15888,16 @@
       "contenu": ""
     },
     {
+      "statut": "planifie",
+      "theme": "",
+      "estCours": false,
+      "devoirIds": [],
       "id": "sp-7a321d52-2be8-4587-8235-5d72cf580715",
       "date": "2027-01-01",
       "debut": "15:00",
       "fin": "16:00",
       "matiere": "Général",
-      "titre": "CALL",
-      "theme": "",
-      "statut": "planifie",
-      "estCours": false
+      "titre": "CALL"
     }
   ],
   "geopolitique_revisions": [
