@@ -60,7 +60,24 @@ export function Agenda({ initialDate }) {
   } = useCarnet();
   const [monday, setMonday] = useState(() => mondayOf(initialDate || today));
   const [glissantStart, setGlissantStart] = useState(() => initialDate || today);
-  const [viewMode, setViewMode] = useState("semaine"); // "semaine" | "glissant" | "mois"
+  // Mémorisé (pas de position par défaut) : une fois choisi, "semaine" /
+  // "glissant" / "mois" reste le mode affiché à chaque retour sur l'Agenda.
+  const [viewMode, setViewModeRaw] = useState(() => {
+    try {
+      return localStorage.getItem("agenda.viewMode") || "semaine";
+    } catch {
+      return "semaine";
+    }
+  });
+  const setViewMode = (mode) => {
+    setViewModeRaw(mode);
+    try {
+      localStorage.setItem("agenda.viewMode", mode);
+    } catch {
+      // Stockage indisponible (navigation privée...) — tant pis, le choix ne
+      // survivra pas à cette session, mais la vue change quand même.
+    }
+  };
   const [moisRef, setMoisRef] = useState(() => firstOfMonth(initialDate || today));
   const [showForm, setShowForm] = useState(false);
   const [editing, setEditing] = useState(null);
